@@ -1,0 +1,976 @@
+{
+  "versao": "2026-12-12",
+  "fonte": "conector TOTEM de produção (https://mcp.totemlaw.ai/mcp), ferramenta listar_workflows",
+  "total": 144,
+  "tabulares": 15,
+  "assistentes": 129,
+  "como_usar": "Conecte https://mcp.totemlaw.ai/mcp no seu agente e peça o workflow pelo nome ou pelo id.",
+  "areas": [
+    {
+      "area": "Bancário e Financeiro",
+      "quantidade": 4,
+      "workflows": [
+        {
+          "id": "builtin-totem-elaborar-checklist-de-condicoes-precedentes",
+          "nome": "Elaborar checklist de condicoes precedentes",
+          "area": "Bancário e Financeiro",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-financiamento-analisar-documento",
+          "nome": "Financiamento analisar documento",
+          "area": "Bancário e Financeiro",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-tabular-financiamento-bancario-e-financeiro",
+          "nome": "Tabular financiamento bancario e financeiro",
+          "area": "Bancário e Financeiro",
+          "tipo": "tabular"
+        },
+        {
+          "id": "builtin-totem-tabular-regulamento-de-fundo-bancario-e-financeiro",
+          "nome": "Tabular regulamento de fundo bancario e financeiro",
+          "area": "Bancário e Financeiro",
+          "tipo": "tabular"
+        }
+      ]
+    },
+    {
+      "area": "Contencioso Arbitral",
+      "quantidade": 18,
+      "workflows": [
+        {
+          "id": "builtin-totem-arbitragem-triagem-da-disputa",
+          "nome": "Arbitragem triagem da disputa",
+          "area": "Contencioso Arbitral",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-arbitro-analisar-revelacao",
+          "nome": "Arbitro analisar revelacao",
+          "area": "Contencioso Arbitral",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-audiencia-arbitral-preparar",
+          "nome": "Audiencia arbitral preparar",
+          "area": "Contencioso Arbitral",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-clausula-compromissoria-analisar",
+          "nome": "Clausula compromissoria analisar",
+          "area": "Contencioso Arbitral",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-clausula-compromissoria-elaborar",
+          "nome": "Clausula compromissoria elaborar",
+          "area": "Contencioso Arbitral",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-exibicao-de-documentos-redfern-schedule",
+          "nome": "Exibicao de documentos redfern schedule",
+          "area": "Contencioso Arbitral",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-laudo-pericial-analisar",
+          "nome": "Laudo pericial analisar",
+          "area": "Contencioso Arbitral",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-pedido-de-esclarecimentos-elaborar",
+          "nome": "Pedido de esclarecimentos elaborar",
+          "area": "Contencioso Arbitral",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-requerimento-de-arbitragem-elaborar",
+          "nome": "Requerimento de arbitragem elaborar",
+          "area": "Contencioso Arbitral",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-resposta-ao-requerimento-elaborar",
+          "nome": "Resposta ao requerimento elaborar",
+          "area": "Contencioso Arbitral",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-sentenca-arbitral-analisar",
+          "nome": "Sentenca arbitral analisar",
+          "area": "Contencioso Arbitral",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-sentenca-estrangeira-homologar-no-stj",
+          "nome": "Sentenca estrangeira homologar no stj",
+          "area": "Contencioso Arbitral",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-termo-de-arbitragem-analisar",
+          "nome": "Termo de arbitragem analisar",
+          "area": "Contencioso Arbitral",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-witness-statement-revisar",
+          "nome": "Witness statement revisar",
+          "area": "Contencioso Arbitral",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-workflow-de-arbitragem-criar",
+          "nome": "Workflow de arbitragem criar",
+          "area": "Contencioso Arbitral",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-tabular-arbitragem-cronologia-dos-fatos-contencioso-arbitral",
+          "nome": "Tabular arbitragem cronologia dos fatos contencioso arbitral",
+          "area": "Contencioso Arbitral",
+          "tipo": "tabular"
+        },
+        {
+          "id": "builtin-totem-tabular-arbitro-comparar-candidatos-contencioso-arbitral",
+          "nome": "Tabular arbitro comparar candidatos contencioso arbitral",
+          "area": "Contencioso Arbitral",
+          "tipo": "tabular"
+        },
+        {
+          "id": "builtin-totem-tabular-exibicao-de-documentos-revisar-documentos-recebidos-contencioso-arbitral",
+          "nome": "Tabular exibicao de documentos revisar documentos recebidos contencioso arbitral",
+          "area": "Contencioso Arbitral",
+          "tipo": "tabular"
+        }
+      ]
+    },
+    {
+      "area": "Contencioso Cível",
+      "quantidade": 20,
+      "workflows": [
+        {
+          "id": "builtin-totem-audiencia-preparar",
+          "nome": "Audiencia preparar",
+          "area": "Contencioso Cível",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-contestacao-redigir",
+          "nome": "Contestacao redigir",
+          "area": "Contencioso Cível",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-contestacao-revisar-antes-do-protocolo",
+          "nome": "Contestacao revisar antes do protocolo",
+          "area": "Contencioso Cível",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-contrarrazoes-redigir",
+          "nome": "Contrarrazoes redigir",
+          "area": "Contencioso Cível",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-cumprimento-de-sentenca-impugnar",
+          "nome": "Cumprimento de sentenca impugnar",
+          "area": "Contencioso Cível",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-decisao-ou-sentenca-analisar-e-indicar-recurso",
+          "nome": "Decisao ou sentenca analisar e indicar recurso",
+          "area": "Contencioso Cível",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-embargos-de-declaracao-redigir",
+          "nome": "Embargos de declaracao redigir",
+          "area": "Contencioso Cível",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-exposicao-e-provisao-classificar",
+          "nome": "Exposicao e provisao classificar",
+          "area": "Contencioso Cível",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-laudo-pericial-analisar-e-manifestar",
+          "nome": "Laudo pericial analisar e manifestar",
+          "area": "Contencioso Cível",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-minuta-de-acordo-judicial-redigir",
+          "nome": "Minuta de acordo judicial redigir",
+          "area": "Contencioso Cível",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-pericia-formular-quesitos",
+          "nome": "Pericia formular quesitos",
+          "area": "Contencioso Cível",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-peticao-inicial-revisar-antes-do-protocolo",
+          "nome": "Peticao inicial revisar antes do protocolo",
+          "area": "Contencioso Cível",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-prazos-processuais-calcular",
+          "nome": "Prazos processuais calcular",
+          "area": "Contencioso Cível",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-recurso-redigir",
+          "nome": "Recurso redigir",
+          "area": "Contencioso Cível",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-relatorio-do-processo-elaborar",
+          "nome": "Relatorio do processo elaborar",
+          "area": "Contencioso Cível",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-replica-analisar-defesa-e-redigir",
+          "nome": "Replica analisar defesa e redigir",
+          "area": "Contencioso Cível",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-triagem-de-acao-recebida",
+          "nome": "Triagem de acao recebida",
+          "area": "Contencioso Cível",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-varredura-de-instrucao-embutida",
+          "nome": "Varredura de instrucao embutida",
+          "area": "Contencioso Cível",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-tabular-analise-de-subsidios-contencioso-civel",
+          "nome": "Tabular analise de subsidios contencioso civel",
+          "area": "Contencioso Cível",
+          "tipo": "tabular"
+        },
+        {
+          "id": "builtin-totem-tabular-producao-de-provas-contencioso-civel",
+          "nome": "Tabular producao de provas contencioso civel",
+          "area": "Contencioso Cível",
+          "tipo": "tabular"
+        }
+      ]
+    },
+    {
+      "area": "Contencioso Cível — Cobrança e Execução",
+      "quantidade": 3,
+      "workflows": [
+        {
+          "id": "builtin-totem-embargos-a-execucao-impugnar",
+          "nome": "Embargos a execucao impugnar",
+          "area": "Contencioso Cível — Cobrança e Execução",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-embargos-a-execucao-redigir",
+          "nome": "Embargos a execucao redigir",
+          "area": "Contencioso Cível — Cobrança e Execução",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-embargos-monitorios-redigir",
+          "nome": "Embargos monitorios redigir",
+          "area": "Contencioso Cível — Cobrança e Execução",
+          "tipo": "assistente"
+        }
+      ]
+    },
+    {
+      "area": "Contencioso Cível — Locação",
+      "quantidade": 4,
+      "workflows": [
+        {
+          "id": "builtin-totem-contestacao-locacao-e-intermediacao-imobiliaria",
+          "nome": "Contestacao locacao e intermediacao imobiliaria",
+          "area": "Contencioso Cível — Locação",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-despejo-por-falta-de-pagamento-defesa-do-locatario",
+          "nome": "Despejo por falta de pagamento defesa do locatario",
+          "area": "Contencioso Cível — Locação",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-minuta-de-acordo-locacao",
+          "nome": "Minuta de acordo locacao",
+          "area": "Contencioso Cível — Locação",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-triagem-locacao-e-intermediacao-imobiliaria",
+          "nome": "Triagem locacao e intermediacao imobiliaria",
+          "area": "Contencioso Cível — Locação",
+          "tipo": "assistente"
+        }
+      ]
+    },
+    {
+      "area": "Contratos Comerciais",
+      "quantidade": 10,
+      "workflows": [
+        {
+          "id": "builtin-totem-distribuicao-analisar-documento",
+          "nome": "Distribuicao analisar documento",
+          "area": "Contratos Comerciais",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-fornecimento-analisar-documento",
+          "nome": "Fornecimento analisar documento",
+          "area": "Contratos Comerciais",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-franquia-analisar-documento",
+          "nome": "Franquia analisar documento",
+          "area": "Contratos Comerciais",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-parceria-comercial-analisar-documento",
+          "nome": "Parceria comercial analisar documento",
+          "area": "Contratos Comerciais",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-revenda-de-produtos-analisar-documento",
+          "nome": "Revenda de produtos analisar documento",
+          "area": "Contratos Comerciais",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-transporte-de-cargas-analisar-documento",
+          "nome": "Transporte de cargas analisar documento",
+          "area": "Contratos Comerciais",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-tabular-contrato-comercial-contratos-comerciais",
+          "nome": "Tabular contrato comercial contratos comerciais",
+          "area": "Contratos Comerciais",
+          "tipo": "tabular"
+        },
+        {
+          "id": "builtin-totem-tabular-fornecimento-contratos-comerciais",
+          "nome": "Tabular fornecimento contratos comerciais",
+          "area": "Contratos Comerciais",
+          "tipo": "tabular"
+        },
+        {
+          "id": "builtin-totem-tabular-locacao-comercial-contratos-comerciais",
+          "nome": "Tabular locacao comercial contratos comerciais",
+          "area": "Contratos Comerciais",
+          "tipo": "tabular"
+        },
+        {
+          "id": "builtin-totem-tabular-nda-contratos-comerciais",
+          "nome": "Tabular nda contratos comerciais",
+          "area": "Contratos Comerciais",
+          "tipo": "tabular"
+        }
+      ]
+    },
+    {
+      "area": "Contratos Gerais",
+      "quantidade": 21,
+      "workflows": [
+        {
+          "id": "builtin-totem-aditivo-contratual-analisar-documento",
+          "nome": "Aditivo contratual analisar documento",
+          "area": "Contratos Gerais",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-codigo-de-conduta-e-compliance-analisar-documento",
+          "nome": "Codigo de conduta e compliance analisar documento",
+          "area": "Contratos Gerais",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-comodato-analisar-documento",
+          "nome": "Comodato analisar documento",
+          "area": "Contratos Gerais",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-comparar-com-playbook-do-cliente",
+          "nome": "Comparar com playbook do cliente",
+          "area": "Contratos Gerais",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-comparar-duas-versoes",
+          "nome": "Comparar duas versoes",
+          "area": "Contratos Gerais",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-contrato-sem-workflow-especifico-analisar-documento",
+          "nome": "Contrato sem workflow especifico analisar documento",
+          "area": "Contratos Gerais",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-criar-workflow",
+          "nome": "Criar workflow",
+          "area": "Contratos Gerais",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-distrato-e-quitacao-analisar-documento",
+          "nome": "Distrato e quitacao analisar documento",
+          "area": "Contratos Gerais",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-elaborar-a-partir-de-template",
+          "nome": "Elaborar a partir de template",
+          "area": "Contratos Gerais",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-elaborar-lista-de-pontos-em-aberto",
+          "nome": "Elaborar lista de pontos em aberto",
+          "area": "Contratos Gerais",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-elaborar-nda",
+          "nome": "Elaborar nda",
+          "area": "Contratos Gerais",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-extrair-termos-chave",
+          "nome": "Extrair termos chave",
+          "area": "Contratos Gerais",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-licenciamento-de-marca-analisar-documento",
+          "nome": "Licenciamento de marca analisar documento",
+          "area": "Contratos Gerais",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-locacao-de-equipamentos-analisar-documento",
+          "nome": "Locacao de equipamentos analisar documento",
+          "area": "Contratos Gerais",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-marketing-e-publicidade-analisar-documento",
+          "nome": "Marketing e publicidade analisar documento",
+          "area": "Contratos Gerais",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-memorando-de-entendimentos-analisar-documento",
+          "nome": "Memorando de entendimentos analisar documento",
+          "area": "Contratos Gerais",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-nda-analisar-documento",
+          "nome": "Nda analisar documento",
+          "area": "Contratos Gerais",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-nda-comparar-com-playbook",
+          "nome": "Nda comparar com playbook",
+          "area": "Contratos Gerais",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-patrocinio-de-evento-analisar-documento",
+          "nome": "Patrocinio de evento analisar documento",
+          "area": "Contratos Gerais",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-procuracao-analisar-documento",
+          "nome": "Procuracao analisar documento",
+          "area": "Contratos Gerais",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-termos-de-uso-e-privacidade-analisar-documento",
+          "nome": "Termos de uso e privacidade analisar documento",
+          "area": "Contratos Gerais",
+          "tipo": "assistente"
+        }
+      ]
+    },
+    {
+      "area": "Imobiliário",
+      "quantidade": 16,
+      "workflows": [
+        {
+          "id": "builtin-totem-administracao-de-condominio-analisar-documento",
+          "nome": "Administracao de condominio analisar documento",
+          "area": "Imobiliário",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-administracao-de-imoveis-analisar-documento",
+          "nome": "Administracao de imoveis analisar documento",
+          "area": "Imobiliário",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-cessao-de-locacao-analisar-documento",
+          "nome": "Cessao de locacao analisar documento",
+          "area": "Imobiliário",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-compra-e-venda-com-alienacao-fiduciaria-analisar-documento",
+          "nome": "Compra e venda com alienacao fiduciaria analisar documento",
+          "area": "Imobiliário",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-compra-e-venda-de-imovel-analisar-documento",
+          "nome": "Compra e venda de imovel analisar documento",
+          "area": "Imobiliário",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-corretagem-imobiliaria-analisar-documento",
+          "nome": "Corretagem imobiliaria analisar documento",
+          "area": "Imobiliário",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-distrato-de-locacao-analisar-documento",
+          "nome": "Distrato de locacao analisar documento",
+          "area": "Imobiliário",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-elaborar-locacao-comercial",
+          "nome": "Elaborar locacao comercial",
+          "area": "Imobiliário",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-elaborar-locacao-residencial",
+          "nome": "Elaborar locacao residencial",
+          "area": "Imobiliário",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-locacao-com-opcao-de-compra-analisar-documento",
+          "nome": "Locacao com opcao de compra analisar documento",
+          "area": "Imobiliário",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-locacao-comercial-analisar-documento",
+          "nome": "Locacao comercial analisar documento",
+          "area": "Imobiliário",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-locacao-comercial-comparar-com-playbook",
+          "nome": "Locacao comercial comparar com playbook",
+          "area": "Imobiliário",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-locacao-por-temporada-analisar-documento",
+          "nome": "Locacao por temporada analisar documento",
+          "area": "Imobiliário",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-locacao-residencial-analisar-documento",
+          "nome": "Locacao residencial analisar documento",
+          "area": "Imobiliário",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-promessa-de-compra-e-venda-analisar-documento",
+          "nome": "Promessa de compra e venda analisar documento",
+          "area": "Imobiliário",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-sublocacao-analisar-documento",
+          "nome": "Sublocacao analisar documento",
+          "area": "Imobiliário",
+          "tipo": "assistente"
+        }
+      ]
+    },
+    {
+      "area": "Private Equity e Venture Capital",
+      "quantidade": 1,
+      "workflows": [
+        {
+          "id": "builtin-totem-mutuo-conversivel-analisar-documento",
+          "nome": "Mutuo conversivel analisar documento",
+          "area": "Private Equity e Venture Capital",
+          "tipo": "assistente"
+        }
+      ]
+    },
+    {
+      "area": "Propriedade Industrial",
+      "quantidade": 1,
+      "workflows": [
+        {
+          "id": "builtin-totem-oposicao-a-registro-de-marca-analisar-documento",
+          "nome": "Oposicao a registro de marca analisar documento",
+          "area": "Propriedade Industrial",
+          "tipo": "assistente"
+        }
+      ]
+    },
+    {
+      "area": "Serviços",
+      "quantidade": 8,
+      "workflows": [
+        {
+          "id": "builtin-totem-consultoria-analisar-documento",
+          "nome": "Consultoria analisar documento",
+          "area": "Serviços",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-elaborar-prestacao-de-servicos",
+          "nome": "Elaborar prestacao de servicos",
+          "area": "Serviços",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-empreitada-analisar-documento",
+          "nome": "Empreitada analisar documento",
+          "area": "Serviços",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-manutencao-analisar-documento",
+          "nome": "Manutencao analisar documento",
+          "area": "Serviços",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-organizacao-e-promocao-de-eventos-analisar-documento",
+          "nome": "Organizacao e promocao de eventos analisar documento",
+          "area": "Serviços",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-prestacao-de-servicos-analisar-documento",
+          "nome": "Prestacao de servicos analisar documento",
+          "area": "Serviços",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-prestacao-de-servicos-comparar-com-playbook",
+          "nome": "Prestacao de servicos comparar com playbook",
+          "area": "Serviços",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-prestacao-de-servicos-juridicos-analisar-documento",
+          "nome": "Prestacao de servicos juridicos analisar documento",
+          "area": "Serviços",
+          "tipo": "assistente"
+        }
+      ]
+    },
+    {
+      "area": "Serviços / Construção",
+      "quantidade": 1,
+      "workflows": [
+        {
+          "id": "builtin-totem-elaborar-empreitada",
+          "nome": "Elaborar empreitada",
+          "area": "Serviços / Construção",
+          "tipo": "assistente"
+        }
+      ]
+    },
+    {
+      "area": "Societário e M&A",
+      "quantidade": 14,
+      "workflows": [
+        {
+          "id": "builtin-totem-acordo-de-investimento-scp-analisar-documento",
+          "nome": "Acordo de investimento scp analisar documento",
+          "area": "Societário e M&A",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-acordo-de-socios-analisar-documento",
+          "nome": "Acordo de socios analisar documento",
+          "area": "Societário e M&A",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-ata-de-assembleia-analisar-documento",
+          "nome": "Ata de assembleia analisar documento",
+          "area": "Societário e M&A",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-compra-e-venda-de-participacao-societaria-analisar-documento",
+          "nome": "Compra e venda de participacao societaria analisar documento",
+          "area": "Societário e M&A",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-contrato-social-analisar-documento",
+          "nome": "Contrato social analisar documento",
+          "area": "Societário e M&A",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-due-diligence-m-a-analisar-documento",
+          "nome": "Due diligence m a analisar documento",
+          "area": "Societário e M&A",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-fechamento-m-a-analisar-documento",
+          "nome": "Fechamento m a analisar documento",
+          "area": "Societário e M&A",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-opcao-e-penhor-societario-analisar-documento",
+          "nome": "Opcao e penhor societario analisar documento",
+          "area": "Societário e M&A",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-operacoes-societarias-analisar-documento",
+          "nome": "Operacoes societarias analisar documento",
+          "area": "Societário e M&A",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-procuracao-societaria-analisar-documento",
+          "nome": "Procuracao societaria analisar documento",
+          "area": "Societário e M&A",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-term-sheet-m-a-analisar-documento",
+          "nome": "Term sheet m a analisar documento",
+          "area": "Societário e M&A",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-tabular-acordo-de-acionistas-societario-e-m-a",
+          "nome": "Tabular acordo de acionistas societario e m a",
+          "area": "Societário e M&A",
+          "tipo": "tabular"
+        },
+        {
+          "id": "builtin-totem-tabular-alteracao-de-controle-societario-e-m-a",
+          "nome": "Tabular alteracao de controle societario e m a",
+          "area": "Societário e M&A",
+          "tipo": "tabular"
+        },
+        {
+          "id": "builtin-totem-tabular-spa-societario-e-m-a",
+          "nome": "Tabular spa societario e m a",
+          "area": "Societário e M&A",
+          "tipo": "tabular"
+        }
+      ]
+    },
+    {
+      "area": "Startups",
+      "quantidade": 7,
+      "workflows": [
+        {
+          "id": "builtin-totem-acordo-de-socios-startup-analisar-documento",
+          "nome": "Acordo de socios startup analisar documento",
+          "area": "Startups",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-contrato-pj-startup-analisar-documento",
+          "nome": "Contrato pj startup analisar documento",
+          "area": "Startups",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-desenvolvimento-de-software-startup-analisar-documento",
+          "nome": "Desenvolvimento de software startup analisar documento",
+          "area": "Startups",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-design-partner-startup-analisar-documento",
+          "nome": "Design partner startup analisar documento",
+          "area": "Startups",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-mutuo-conversivel-startup-analisar-documento",
+          "nome": "Mutuo conversivel startup analisar documento",
+          "area": "Startups",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-nda-startup-analisar-documento",
+          "nome": "Nda startup analisar documento",
+          "area": "Startups",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-term-sheet-m-a-startup-analisar-documento",
+          "nome": "Term sheet m a startup analisar documento",
+          "area": "Startups",
+          "tipo": "assistente"
+        }
+      ]
+    },
+    {
+      "area": "Tecnologia",
+      "quantidade": 10,
+      "workflows": [
+        {
+          "id": "builtin-totem-cloud-computing-analisar-documento",
+          "nome": "Cloud computing analisar documento",
+          "area": "Tecnologia",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-desenvolvimento-de-software-analisar-documento",
+          "nome": "Desenvolvimento de software analisar documento",
+          "area": "Tecnologia",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-desenvolvimento-de-software-comparar-com-playbook",
+          "nome": "Desenvolvimento de software comparar com playbook",
+          "area": "Tecnologia",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-design-partner-e-beta-tester-analisar-documento",
+          "nome": "Design partner e beta tester analisar documento",
+          "area": "Tecnologia",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-elaborar-licenciamento-de-software",
+          "nome": "Elaborar licenciamento de software",
+          "area": "Tecnologia",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-licenca-de-uso-de-software-analisar-documento",
+          "nome": "Licenca de uso de software analisar documento",
+          "area": "Tecnologia",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-licenciamento-de-software-analisar-documento",
+          "nome": "Licenciamento de software analisar documento",
+          "area": "Tecnologia",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-licenciamento-de-software-comparar-com-playbook",
+          "nome": "Licenciamento de software comparar com playbook",
+          "area": "Tecnologia",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-saas-analisar-documento",
+          "nome": "Saas analisar documento",
+          "area": "Tecnologia",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-tratamento-de-dados-pessoais-analisar-documento",
+          "nome": "Tratamento de dados pessoais analisar documento",
+          "area": "Tecnologia",
+          "tipo": "assistente"
+        }
+      ]
+    },
+    {
+      "area": "Trabalhista",
+      "quantidade": 1,
+      "workflows": [
+        {
+          "id": "builtin-totem-elaborar-contrato-de-trabalho",
+          "nome": "Elaborar contrato de trabalho",
+          "area": "Trabalhista",
+          "tipo": "assistente"
+        }
+      ]
+    },
+    {
+      "area": "Trabalhista Consultivo",
+      "quantidade": 5,
+      "workflows": [
+        {
+          "id": "builtin-totem-contrato-de-trabalho-analisar-documento",
+          "nome": "Contrato de trabalho analisar documento",
+          "area": "Trabalhista Consultivo",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-contrato-pj-analisar-documento",
+          "nome": "Contrato pj analisar documento",
+          "area": "Trabalhista Consultivo",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-diretor-estatutario-analisar-documento",
+          "nome": "Diretor estatutario analisar documento",
+          "area": "Trabalhista Consultivo",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-termo-de-estagio-analisar-documento",
+          "nome": "Termo de estagio analisar documento",
+          "area": "Trabalhista Consultivo",
+          "tipo": "assistente"
+        },
+        {
+          "id": "builtin-totem-tabular-contrato-de-trabalho-trabalhista-consultivo",
+          "nome": "Tabular contrato de trabalho trabalhista consultivo",
+          "area": "Trabalhista Consultivo",
+          "tipo": "tabular"
+        }
+      ]
+    }
+  ]
+}

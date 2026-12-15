@@ -1,0 +1,93 @@
+{
+  "name": "vademecum",
+  "owner": {
+    "name": "TOTEM",
+    "url": "https://totemlaw.ai"
+  },
+  "metadata": {
+    "description": "Loja aberta de plugins, workflows e conectores jurídicos brasileiros para agentes de IA. Grátis e de código aberto.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "verificador-citacoes",
+      "source": "./plugins/verificador-citacoes",
+      "description": "Confere se leis, súmulas e processos citados numa peça existem e dizem o que a peça afirma.",
+      "version": "0.1.0",
+      "category": "contencioso",
+      "keywords": [
+        "citações",
+        "alucinação",
+        "jurisprudência",
+        "CNJ"
+      ]
+    },
+    {
+      "name": "dados-publicos-brasil",
+      "source": "./plugins/dados-publicos-brasil",
+      "description": "Prazos processuais, correção monetária, CNPJ, sanções, licitações e projetos de lei com dados abertos.",
+      "version": "0.1.0",
+      "category": "dados-publicos",
+      "keywords": [
+        "prazo",
+        "Selic",
+        "IPCA",
+        "CNPJ",
+        "CEIS",
+        "PNCP"
+      ]
+    },
+    {
+      "name": "publicidade-oab",
+      "source": "./plugins/publicidade-oab",
+      "description": "Confere site, post ou material do escritório contra o Provimento 205/2021 e o Código de Ética da OAB, item por item, e sugere texto para o que precisa mudar.",
+      "version": "0.1.0",
+      "category": "gestao-do-escritorio",
+      "keywords": [
+        "publicidade",
+        "OAB",
+        "Provimento 205",
+        "marketing jurídico"
+      ]
+    },
+    {
+      "name": "conflito-de-interesse",
+      "source": "./plugins/conflito-de-interesse",
+      "description": "Checa conflito de interesse contra a lista de clientes e partes do próprio escritório, com nomes parecidos, CNPJ e CPF informados pelo advogado. A lista fica no computador do escritório.",
+      "version": "0.1.0",
+      "category": "gestao-do-escritorio",
+      "keywords": [
+        "conflito de interesses",
+        "ética",
+        "CED",
+        "triagem"
+      ]
+    },
+    {
+      "name": "cotacao-proposta",
+      "source": "./plugins/cotacao-proposta",
+      "description": "Calcula o valor de uma demanda pela tabela de honorários do escritório (faixa, urgência, rodadas extras) e monta a proposta em texto e HTML para impressão.",
+      "version": "0.1.0",
+      "category": "gestao-do-escritorio",
+      "keywords": [
+        "honorários",
+        "proposta",
+        "orçamento",
+        "cotação"
+      ]
+    },
+    {
+      "name": "contrato-honorarios-ia",
+      "source": "./plugins/contrato-honorarios-ia",
+      "description": "Monta o contrato de honorários com cláusula de uso de IA conforme a Recomendação CFOAB nº 001/2024 e registra o aceite do cliente com código de verificação.",
+      "version": "0.1.0",
+      "category": "gestao-do-escritorio",
+      "keywords": [
+        "contrato de honorários",
+        "IA",
+        "CFOAB",
+        "aceite"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "verificador-citacoes",
+  "version": "0.1.0",
+  "description": "Confere leis, súmulas, temas e julgados citados numa peça antes do protocolo. Grátis. Nunca chama de inexistente o que só não foi encontrado.",
+  "author": { "name": "TOTEM", "url": "https://totemlaw.ai" },
+  "homepage": "https://totemlaw.ai/vademecum",
+  "license": "Apache-2.0",
+  "keywords": ["citações", "jurisprudência", "alucinação", "verificação", "CNJ", "DJEN"]
+}

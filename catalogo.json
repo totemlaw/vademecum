@@ -1,0 +1,418 @@
+{
+  "versao": "0.1.0",
+  "atualizado_em": "2026-12-15",
+  "selos": {
+    "testado": "A TOTEM rodou e testou.",
+    "listado": "Código aberto de terceiros. A TOTEM conferiu a licença, não o funcionamento."
+  },
+  "itens": [
+    {
+      "nome": "verificador-citacoes",
+      "origem": "TOTEM",
+      "tipo": "plugin",
+      "categoria": "Contencioso",
+      "licenca": "Apache-2.0",
+      "caminho": "plugins/verificador-citacoes",
+      "descricao": "Confere leis, súmulas e processos citados numa peça.",
+      "selo": "testado"
+    },
+    {
+      "nome": "workflows-totem",
+      "origem": "TOTEM",
+      "tipo": "workflows",
+      "categoria": "Vários",
+      "licenca": "Apache-2.0",
+      "caminho": "workflows",
+      "descricao": "144 workflows jurídicos (15 tabulares e 129 assistentes) em 17 áreas, pelo conector mcp.totemlaw.ai/mcp.",
+      "selo": "testado"
+    },
+    {
+      "nome": "minutas-padrao",
+      "origem": "TOTEM",
+      "tipo": "minutas",
+      "categoria": "Contratos e Societário",
+      "acesso": "conector https://mcp.totemlaw.ai/mcp",
+      "descricao": "114 minutas-padrão em 11 áreas, preenchidas pelo agente através do conector TOTEM. Não há download dos arquivos."
+    },
+    {
+      "nome": "dados-publicos-brasil",
+      "origem": "TOTEM",
+      "tipo": "plugin",
+      "categoria": "Dados públicos",
+      "licenca": "Apache-2.0",
+      "caminho": "plugins/dados-publicos-brasil",
+      "descricao": "Prazos, correção monetária, CNPJ, sanções, licitações e projetos de lei.",
+      "selo": "testado"
+    },
+    {
+      "nome": "publicidade-oab",
+      "origem": "TOTEM",
+      "tipo": "plugin",
+      "categoria": "Gestão do escritório",
+      "licenca": "Apache-2.0",
+      "caminho": "plugins/publicidade-oab",
+      "descricao": "Confere site, post ou material do escritório contra o Provimento 205/2021 e o Código de Ética da OAB, item por item, e sugere texto para o que precisa mudar.",
+      "selo": "testado"
+    },
+    {
+      "nome": "conflito-de-interesse",
+      "origem": "TOTEM",
+      "tipo": "plugin",
+      "categoria": "Gestão do escritório",
+      "licenca": "Apache-2.0",
+      "caminho": "plugins/conflito-de-interesse",
+      "descricao": "Checa conflito de interesse contra a lista de clientes e partes do próprio escritório, com nomes parecidos, CNPJ e CPF informados pelo advogado. A lista fica no computador do escritório.",
+      "selo": "testado"
+    },
+    {
+      "nome": "cotacao-proposta",
+      "origem": "TOTEM",
+      "tipo": "plugin",
+      "categoria": "Gestão do escritório",
+      "licenca": "Apache-2.0",
+      "caminho": "plugins/cotacao-proposta",
+      "descricao": "Calcula o valor de uma demanda pela tabela de honorários do escritório (faixa, urgência, rodadas extras) e monta a proposta em texto e HTML para impressão.",
+      "selo": "testado"
+    },
+    {
+      "nome": "contrato-honorarios-ia",
+      "origem": "TOTEM",
+      "tipo": "plugin",
+      "categoria": "Gestão do escritório",
+      "licenca": "Apache-2.0",
+      "caminho": "plugins/contrato-honorarios-ia",
+      "descricao": "Monta o contrato de honorários com cláusula de uso de IA conforme a Recomendação CFOAB nº 001/2024 e registra o aceite do cliente com código de verificação.",
+      "selo": "testado"
+    },
+    {
+      "nome": "totem-dados-abertos",
+      "origem": "TOTEM",
+      "tipo": "conector MCP",
+      "categoria": "Dados públicos",
+      "licenca": "Apache-2.0",
+      "caminho": "conectores/totem-dados-abertos",
+      "descricao": "8 ferramentas: número CNJ, prazo, correção, sanções, licitações, CNPJ, projetos de lei, diários municipais.",
+      "selo": "testado"
+    },
+    {
+      "nome": "totem",
+      "origem": "TOTEM",
+      "tipo": "conector MCP",
+      "categoria": "Legislação e jurisprudência",
+      "licenca": "uso gratuito",
+      "descricao": "Legislação federal, súmulas, base de acórdãos e comunicações do DJEN.",
+      "selo": "testado"
+    },
+    {
+      "nome": "leis-mcp",
+      "licenca": "MIT",
+      "tipo": "conector MCP",
+      "categoria": "Legislação",
+      "descricao": "Busca e cita o texto de normas brasileiras.",
+      "aviso": "A base vem de OCR: confira o texto na fonte oficial.",
+      "origem": "terceiros",
+      "link": "https://github.com/mazulo/leis-mcp",
+      "selo": "listado"
+    },
+    {
+      "nome": "br-eli-mcp",
+      "licenca": "Apache-2.0",
+      "tipo": "conector MCP",
+      "categoria": "Legislação",
+      "descricao": "Câmara, Senado, LexML e outras fontes abertas, sem chave.",
+      "aviso": "Tem módulo DataJud. Usa a API Pública do DataJud. Pelos termos de uso do CNJ (itens 3.3 e 3.8) e pela Portaria CNJ 160/2020, art. 4º, §§ 2º e 3º, os dados são só para fins não comerciais e é vedada a exploração comercial.",
+      "origem": "terceiros",
+      "link": "https://github.com/matematicsolutions/br-eli-mcp",
+      "selo": "listado"
+    },
+    {
+      "nome": "bnp-api",
+      "licenca": "MIT",
+      "tipo": "conector MCP",
+      "categoria": "Jurisprudência",
+      "descricao": "Precedentes qualificados do Banco Nacional de Precedentes do CNJ.",
+      "origem": "terceiros",
+      "link": "https://github.com/georgemarmelstein/bnp-api",
+      "selo": "listado"
+    },
+    {
+      "nome": "dados-publicos-mcp",
+      "licenca": "MIT ou AGPL-3.0 (conflito no repositório)",
+      "tipo": "conector MCP",
+      "categoria": "Dados públicos",
+      "descricao": "Legislação, compras públicas, sanções e CNPJ, local.",
+      "origem": "terceiros",
+      "link": "https://github.com/Licitei/dados-publicos-mcp",
+      "selo": "listado",
+      "aviso": "O README fala em AGPL-3.0-only e o arquivo LICENSE em MIT. Até o autor esclarecer, trate como AGPL-3.0: quem modificar e oferecer como serviço pela rede precisa abrir o código modificado."
+    },
+    {
+      "nome": "lgpd-skills",
+      "licenca": "MIT",
+      "tipo": "skills",
+      "categoria": "Privacidade",
+      "descricao": "Conformidade com a LGPD e as resoluções da ANPD.",
+      "origem": "terceiros",
+      "link": "https://github.com/goul4rt/lgpd-skills",
+      "selo": "listado"
+    },
+    {
+      "nome": "prazo-sentinel",
+      "licenca": "MIT",
+      "tipo": "skill",
+      "categoria": "Contencioso",
+      "descricao": "Cálculo e alerta de prazos processuais.",
+      "origem": "terceiros",
+      "link": "https://github.com/neimaciel/prazo-sentinel",
+      "selo": "listado"
+    },
+    {
+      "nome": "redator-adversarial",
+      "licenca": "MIT",
+      "tipo": "skill",
+      "categoria": "Contencioso",
+      "descricao": "Redação de peças com simulação do juiz e da parte contrária.",
+      "origem": "terceiros",
+      "link": "https://github.com/neimaciel/redator-adversarial",
+      "selo": "listado"
+    },
+    {
+      "nome": "lex-intelligentia-skills",
+      "licenca": "MIT",
+      "tipo": "skills",
+      "categoria": "Geral",
+      "descricao": "17 skills para o direito brasileiro.",
+      "origem": "terceiros",
+      "link": "https://github.com/ma-serra/lex-intelligentia-skills",
+      "selo": "listado"
+    },
+    {
+      "nome": "labdados-skills",
+      "licenca": "MIT",
+      "tipo": "marketplace de skills",
+      "categoria": "Jurimetria",
+      "descricao": "Skills para pesquisa empírica em direito.",
+      "origem": "terceiros",
+      "link": "https://github.com/lab-dados/labdados-skills",
+      "selo": "listado"
+    },
+    {
+      "nome": "juscraper-mcp",
+      "licenca": "MIT",
+      "tipo": "conector MCP",
+      "categoria": "Jurisprudência",
+      "descricao": "Consultas a tribunais brasileiros pelo juscraper.",
+      "aviso": "Raspador: consulta sites de tribunais sem API oficial. Confira os termos de uso de cada tribunal e respeite limites de acesso.",
+      "origem": "terceiros",
+      "link": "https://github.com/lab-dados/juscraper-mcp",
+      "selo": "listado"
+    },
+    {
+      "nome": "juscraper",
+      "licenca": "MIT",
+      "tipo": "biblioteca Python",
+      "categoria": "Jurimetria",
+      "descricao": "Raspador de tribunais brasileiros.",
+      "aviso": "Raspador: consulta sites de tribunais sem API oficial. Confira os termos de uso de cada tribunal e respeite limites de acesso.",
+      "origem": "terceiros",
+      "link": "https://github.com/jtrecenti/juscraper",
+      "selo": "listado"
+    },
+    {
+      "nome": "BrasilAPI",
+      "licenca": "MIT",
+      "tipo": "API",
+      "categoria": "Dados públicos",
+      "descricao": "CEP, CNPJ, feriados, bancos e outros dados públicos.",
+      "origem": "terceiros",
+      "link": "https://github.com/BrasilAPI/BrasilAPI",
+      "selo": "listado"
+    },
+    {
+      "nome": "mcp-brasil",
+      "licenca": "MIT",
+      "tipo": "conector MCP",
+      "categoria": "Dados públicos",
+      "descricao": "Cerca de 70 APIs públicas brasileiras.",
+      "aviso": "Tem módulo DataJud. Usa a API Pública do DataJud. Pelos termos de uso do CNJ (itens 3.3 e 3.8) e pela Portaria CNJ 160/2020, art. 4º, §§ 2º e 3º, os dados são só para fins não comerciais e é vedada a exploração comercial. Cada fonte tem licença própria (veja SOURCES.md do projeto).",
+      "origem": "terceiros",
+      "link": "https://github.com/Mcp-Brasil/mcp-brasil",
+      "selo": "listado"
+    },
+    {
+      "nome": "mcp-fiscal-brasil",
+      "licenca": "MIT",
+      "tipo": "conector MCP",
+      "categoria": "Tributário",
+      "descricao": "CNPJ, NF-e, NFS-e, SPED e eSocial.",
+      "origem": "terceiros",
+      "link": "https://github.com/DeHor-Labs/mcp-fiscal-brasil",
+      "selo": "listado",
+      "aviso": "Tem provedor pago opcional (cpfcnpj.com.br), desligado por padrão. Sem a chave, usa só fontes grátis."
+    },
+    {
+      "nome": "mcp-juridico-brasil",
+      "licenca": "MIT",
+      "tipo": "conector MCP",
+      "categoria": "Geral",
+      "descricao": "Plataforma jurídica modular.",
+      "aviso": "As consultas de processo dependem do DataJud. Usa a API Pública do DataJud. Pelos termos de uso do CNJ (itens 3.3 e 3.8) e pela Portaria CNJ 160/2020, art. 4º, §§ 2º e 3º, os dados são só para fins não comerciais e é vedada a exploração comercial.",
+      "origem": "terceiros",
+      "link": "https://github.com/DeHor-Labs/mcp-juridico-brasil",
+      "selo": "listado"
+    },
+    {
+      "nome": "querido-diario-mcp-server",
+      "licenca": "MIT",
+      "tipo": "conector MCP",
+      "categoria": "Dados públicos",
+      "descricao": "Diários oficiais municipais do Querido Diário.",
+      "origem": "terceiros",
+      "link": "https://github.com/lucaspmgomess/querido-diario-mcp-server",
+      "selo": "listado"
+    },
+    {
+      "nome": "claude-for-legal",
+      "licenca": "Apache-2.0",
+      "tipo": "plugins",
+      "categoria": "Geral",
+      "descricao": "Plugins jurídicos da Anthropic, em inglês e com foco nos EUA.",
+      "origem": "terceiros",
+      "link": "https://github.com/anthropics/claude-for-legal",
+      "selo": "listado"
+    },
+    {
+      "nome": "knowledge-work-plugins",
+      "licenca": "Apache-2.0",
+      "tipo": "plugins",
+      "categoria": "Geral",
+      "descricao": "Plugins de trabalho, inclusive o jurídico, da Anthropic.",
+      "origem": "terceiros",
+      "link": "https://github.com/anthropics/knowledge-work-plugins",
+      "selo": "listado"
+    },
+    {
+      "nome": "mcp-dadosbr",
+      "licenca": "AGPL-3.0",
+      "tipo": "conector MCP",
+      "categoria": "Dados públicos",
+      "descricao": "29 ferramentas de dados públicos brasileiros.",
+      "aviso": "Licença AGPL-3.0: quem modificar o código e oferecer como serviço pela rede precisa abrir o código modificado. Tem módulo DataJud. Usa a API Pública do DataJud. Pelos termos de uso do CNJ (itens 3.3 e 3.8) e pela Portaria CNJ 160/2020, art. 4º, §§ 2º e 3º, os dados são só para fins não comerciais e é vedada a exploração comercial. Tem consultas de pessoas por nome (mandados e procurados): use só com base legal na LGPD.",
+      "origem": "terceiros",
+      "link": "https://github.com/cristianoaredes/mcp-dadosbr",
+      "selo": "listado"
+    },
+    {
+      "nome": "validate-cnj",
+      "licenca": "MIT",
+      "tipo": "biblioteca",
+      "categoria": "Contencioso",
+      "descricao": "Validador de números de processo CNJ.",
+      "origem": "terceiros",
+      "link": "https://github.com/bipbop/validate-cnj",
+      "selo": "listado"
+    },
+    {
+      "nome": "advogado-br",
+      "licenca": "MIT",
+      "tipo": "plugin",
+      "categoria": "Geral",
+      "descricao": "Agente de direito brasileiro para o Claude.",
+      "origem": "terceiros",
+      "link": "https://github.com/eduardommss/advogado-br",
+      "selo": "listado"
+    },
+    {
+      "nome": "claude-skill-advogado-br",
+      "licenca": "MIT",
+      "tipo": "skill",
+      "categoria": "Geral",
+      "descricao": "Skill para a advocacia brasileira.",
+      "origem": "terceiros",
+      "link": "https://github.com/npub1337/claude-skill-advogado-br",
+      "selo": "listado"
+    },
+    {
+      "nome": "radar-cnpj-mcp",
+      "licenca": "MIT",
+      "tipo": "conector MCP",
+      "categoria": "Empresas",
+      "descricao": "Localiza empresas por CNAE e região.",
+      "origem": "terceiros",
+      "link": "https://github.com/wendersoon/radar-cnpj-mcp",
+      "selo": "listado",
+      "aviso": "Usa a base aberta de CNPJ da Receita, que inclui sócios e contatos. Para prospecção, respeite a LGPD."
+    },
+    {
+      "nome": "juridico-open",
+      "licenca": "MIT",
+      "tipo": "skills e base",
+      "categoria": "Legislação",
+      "descricao": "Legislação brasileira versionada e skills abertas.",
+      "origem": "terceiros",
+      "link": "https://github.com/criptogus/juridico-open",
+      "selo": "listado"
+    },
+    {
+      "nome": "skills-datajud-djen",
+      "licenca": "MIT",
+      "tipo": "skills",
+      "categoria": "Contencioso",
+      "descricao": "Skills sobre as APIs públicas do CNJ.",
+      "aviso": "Uma das skills depende do DataJud. Usa a API Pública do DataJud. Pelos termos de uso do CNJ (itens 3.3 e 3.8) e pela Portaria CNJ 160/2020, art. 4º, §§ 2º e 3º, os dados são só para fins não comerciais e é vedada a exploração comercial.",
+      "origem": "terceiros",
+      "link": "https://github.com/rvsanches/skills-datajud-djen",
+      "selo": "listado"
+    },
+    {
+      "nome": "eyecite",
+      "licenca": "BSD-2-Clause",
+      "tipo": "biblioteca Python",
+      "categoria": "Citações",
+      "descricao": "Extrator de citações jurídicas dos EUA.",
+      "origem": "terceiros",
+      "link": "https://github.com/freelawproject/eyecite",
+      "selo": "listado"
+    }
+  ],
+  "excluidos": [
+    {
+      "tipo": "conectores que buscam pessoas por CPF (nome, situação cadastral ou dados pessoais a partir do CPF)",
+      "motivo": "risco de privacidade (LGPD): a loja é aberta e não controla a finalidade nem a base legal de quem consulta"
+    },
+    {
+      "tipo": "conectores que dependem de API paga pela TOTEM ou de base cujos termos proíbem uso comercial",
+      "motivo": "a loja é grátis e precisa respeitar os termos das fontes. Serviço pago de parceiro entra só em \"parceiros_pagos\", com conta e cobrança do próprio parceiro. Itens com módulo DataJud opcional ficam listados com aviso"
+    }
+  ],
+  "produtos_totem": [
+    {
+      "nome": "TOTEM Radar",
+      "status": "disponivel",
+      "preco": "pago",
+      "acesso": "direto",
+      "link": "https://totemlaw.ai/radar",
+      "descricao": "Due diligence de CNPJ e CPF: sócios, processos judiciais, protestos, dívida ativa e mídia negativa."
+    },
+    {
+      "nome": "TOTEM Arena",
+      "status": "beta_por_convite",
+      "preco": "pago",
+      "acesso": "solicitar_convite",
+      "link": "https://totemlaw.ai/vademecum",
+      "convite": "Solicitar convite na página ou pelo e-mail atendimento@totemlaw.ai",
+      "descricao": "Simulação de audiência e sentença, com perfil do juiz e precedentes. Beta fechado."
+    }
+  ],
+  "parceiros_pagos": [
+    {
+      "nome": "Jurisprudência Fundamenta IA",
+      "status": "a_confirmar_com_parceiro",
+      "preco": "pago, cobrado pela Fundamenta na conta de quem usa",
+      "acesso": "conta_propria",
+      "link": "{{LINK_FUNDAMENTA}}",
+      "descricao": "Busca de jurisprudência dos tribunais, inclusive os que ficam fora da base grátis da TOTEM. Quem quiser cria a própria conta na Fundamenta IA e paga direto a ela.",
+      "aviso": "Serviço pago de terceiro. A TOTEM não cobra por ele e não guarda a sua chave."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "totem": { "type": "http", "url": "https://mcp.totemlaw.ai/mcp" },
+    "totem-dados-abertos": {
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/totemlaw/vademecum#subdirectory=conectores/totem-dados-abertos", "totem-dados-abertos"]
+    }
+  }
+}
