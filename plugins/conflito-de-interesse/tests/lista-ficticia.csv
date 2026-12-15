@@ -1,0 +1,9 @@
+nome;documento;tipo;relacionado_a
+Tecnova Sistemas Ltda.;12.345.678/0001-90;cliente ativo;
+Okamoto Café Ltda.;23.456.789/0001-10;cliente ativo;
+Marina Duarte Costa;123.456.789-09;cliente ativo;
+João Carlos Pereira;111.444.777-35;cliente ativo;
+Studio Lume Design Ltda.;34.567.890/0001-21;ex-cliente;
+Verde Campo Agro S.A.;56.789.012/0001-43;ex-cliente;
+Alfa Embalagens S.A.;45.678.901/0001-32;parte contrária;Marina Duarte Costa
+Juliana Prado Ferraz;987.654.321-00;parte contrária;Okamoto Café Ltda.

@@ -1,0 +1,9 @@
+{
+  "name": "dados-publicos-brasil",
+  "version": "0.1.0",
+  "description": "Prazos processuais, correção monetária com juros pela taxa legal, sanções de empresas (CGU), ficha de CNPJ, licitações (PNCP), projetos de lei (Câmara) e diários municipais. Grátis, com fontes públicas.",
+  "author": { "name": "TOTEM", "url": "https://totemlaw.ai" },
+  "homepage": "https://totemlaw.ai/vademecum",
+  "license": "Apache-2.0",
+  "keywords": ["prazos", "correção monetária", "CEIS", "CNEP", "PNCP", "CNPJ", "dados abertos"]
+}

@@ -1,0 +1,92 @@
+{
+  "_leia": "Modelo com valores fictícios. Troque pelos dados e preços do seu escritório. Valores em reais.",
+  "escritorio": {
+    "nome": "Exemplo Sociedade de Advogados",
+    "cnpj": "00.000.000/0000-00",
+    "registro_oab": "OAB/UF 00.000",
+    "advogado_responsavel": "Nome do Advogado, OAB/UF 000.000",
+    "canal": "por este canal, em dias úteis, das 9h às 18h",
+    "politica_privacidade": "https://exemplo.adv.br/privacidade"
+  },
+  "proposta": {
+    "validade_dias": 7,
+    "dias_pausa_atraso": 10,
+    "multa_atraso_pct": 2,
+    "juros_atraso_mes_pct": 1,
+    "prefixo_numero": "PROP"
+  },
+  "faixas": {
+    "1": { "nome": "Simples", "revisao": 300, "redacao": 400, "rodada_extra": 150 },
+    "2": { "nome": "Padrão", "revisao": 600, "redacao": 800, "rodada_extra": 150 },
+    "3": { "nome": "Complexo", "revisao": 1500, "redacao": 2000, "rodada_extra": 250 },
+    "4": { "nome": "Estratégico", "revisao": 3500, "redacao": 3500, "rodada_extra": 250 }
+  },
+  "porte": {
+    "_leia": "O porte do documento sobe a faixa: acima de paginas_max['1'] ou valor_max['1'] vai para a faixa 2; acima dos limites da faixa 2, para a 3. A faixa 4 vem só do tipo de serviço.",
+    "paginas_max": { "1": 5, "2": 15 },
+    "valor_max": { "1": 50000, "2": 500000 }
+  },
+  "acrescimos": {
+    "urgencia_pct": 50,
+    "idioma_estrangeiro_pct": 0
+  },
+  "formas_pagamento": {
+    "a_vista": "à vista, por Pix ou cartão, depois do aceite",
+    "dividido": "50% no aceite e 50% na entrega",
+    "parcelado": "em até {parcelas}x sem juros no cartão, depois do aceite"
+  },
+  "servicos": [
+    {
+      "id": "S01",
+      "servico": "Revisão de contrato",
+      "faixa": 1,
+      "tipo_preco": "revisao",
+      "prazo_dias_uteis": 2,
+      "prazo_urgente_dias_uteis": 1,
+      "rodadas_ajuste": 1,
+      "itens_incluidos": ["Leitura e comentários no próprio documento", "Lista dos pontos de risco"],
+      "itens_excluidos": ["Negociação direta com a outra parte"],
+      "documentos_necessarios": ["Contrato em Word ou PDF", "Contexto do negócio"],
+      "sinonimos": ["revisar contrato", "analisar contrato"]
+    },
+    {
+      "id": "S02",
+      "servico": "Elaboração de contrato",
+      "faixa": 2,
+      "tipo_preco": "redacao",
+      "prazo_dias_uteis": 3,
+      "prazo_urgente_dias_uteis": 2,
+      "rodadas_ajuste": 1,
+      "itens_incluidos": ["Minuta completa", "Uma reunião curta para alinhar o negócio"],
+      "itens_excluidos": ["Registro em cartório"],
+      "documentos_necessarios": ["Dados das partes", "Condições comerciais combinadas"],
+      "sinonimos": ["fazer contrato", "redigir contrato", "minuta"]
+    },
+    {
+      "id": "S03",
+      "servico": "Notificação extrajudicial",
+      "faixa": 1,
+      "tipo_preco": "redacao",
+      "prazo_dias_uteis": 2,
+      "prazo_urgente_dias_uteis": 1,
+      "rodadas_ajuste": 1,
+      "itens_incluidos": ["Redação da notificação"],
+      "itens_excluidos": ["Envio por cartório e custas"],
+      "documentos_necessarios": ["Documentos que comprovam o fato"],
+      "sinonimos": ["notificar", "notificação"]
+    },
+    {
+      "id": "S04",
+      "servico": "Acordo de sócios",
+      "faixa": 4,
+      "tipo_preco": "redacao",
+      "prazo_dias_uteis": 10,
+      "rodadas_ajuste": 2,
+      "itens_incluidos": ["Minuta do acordo", "Duas reuniões com os sócios"],
+      "itens_excluidos": ["Alteração do contrato social"],
+      "documentos_necessarios": ["Contrato social", "Cap table"],
+      "sinonimos": ["acordo de quotistas", "acordo de acionistas"]
+    }
+  ],
+  "sob_consulta": ["Due diligence", "Programa de adequação à LGPD"]
+}

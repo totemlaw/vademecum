@@ -1,0 +1,17 @@
+{
+  "name": "contrato-honorarios-ia",
+  "version": "0.1.0",
+  "description": "Monta o contrato de honorários com cláusula de uso de IA conforme a Recomendação CFOAB nº 001/2024 e registra o aceite do cliente com código de verificação.",
+  "author": {
+    "name": "TOTEM",
+    "url": "https://totemlaw.ai"
+  },
+  "homepage": "https://totemlaw.ai/vademecum",
+  "license": "Apache-2.0",
+  "keywords": [
+    "contrato de honorários",
+    "IA",
+    "CFOAB",
+    "aceite"
+  ]
+}

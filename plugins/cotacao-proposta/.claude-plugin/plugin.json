@@ -1,0 +1,17 @@
+{
+  "name": "cotacao-proposta",
+  "version": "0.1.0",
+  "description": "Calcula o valor de uma demanda pela tabela de honorários do escritório (faixa, urgência, rodadas extras) e monta a proposta em texto e HTML para impressão.",
+  "author": {
+    "name": "TOTEM",
+    "url": "https://totemlaw.ai"
+  },
+  "homepage": "https://totemlaw.ai/vademecum",
+  "license": "Apache-2.0",
+  "keywords": [
+    "honorários",
+    "proposta",
+    "orçamento",
+    "cotação"
+  ]
+}
