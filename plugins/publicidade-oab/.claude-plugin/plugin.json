@@ -1,0 +1,17 @@
+{
+  "name": "publicidade-oab",
+  "version": "0.1.0",
+  "description": "Confere site, post ou material do escritório contra o Provimento 205/2021 e o Código de Ética da OAB, item por item, e sugere texto para o que precisa mudar.",
+  "author": {
+    "name": "TOTEM",
+    "url": "https://totemlaw.ai"
+  },
+  "homepage": "https://totemlaw.ai/vademecum",
+  "license": "Apache-2.0",
+  "keywords": [
+    "publicidade",
+    "OAB",
+    "Provimento 205",
+    "marketing jurídico"
+  ]
+}

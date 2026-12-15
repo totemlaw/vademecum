@@ -1,0 +1,17 @@
+{
+  "name": "conflito-de-interesse",
+  "version": "0.1.0",
+  "description": "Checa conflito de interesse contra a lista de clientes e partes do próprio escritório, com nomes parecidos, CNPJ e CPF informados pelo advogado. A lista fica no computador do escritório.",
+  "author": {
+    "name": "TOTEM",
+    "url": "https://totemlaw.ai"
+  },
+  "homepage": "https://totemlaw.ai/vademecum",
+  "license": "Apache-2.0",
+  "keywords": [
+    "conflito de interesses",
+    "ética",
+    "CED",
+    "triagem"
+  ]
+}

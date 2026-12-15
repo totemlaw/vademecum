@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "totem-dados-abertos": {
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/totemlaw/vademecum#subdirectory=conectores/totem-dados-abertos", "totem-dados-abertos"],
+      "env": { "PORTAL_TRANSPARENCIA_CHAVE": "${PORTAL_TRANSPARENCIA_CHAVE}" }
+    }
+  }
+}
