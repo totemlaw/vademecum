@@ -66,4 +66,4 @@ Veja `CONTRIBUTING.md`. Terceiros podem incluir itens por pull request.
 
 ## Licença
 
-Código sob Apache 2.0 (veja `LICENSE` e `NOTICE`). Os dados do Observatório da IA na Justiça estão sob CC BY 4.0. As minutas-padrão e os workflows servidos pelo conector TOTEM não têm licença aberta: o uso é grátis pelo conector, mas os textos não são de código aberto. Itens de terceiros seguem a licença de cada projeto, indicada no `catalogo.json`.
+Código sob Apache 2.0 (veja `LICENSE` e `NOTICE`). Os dados do Observatório da IA na Justiça estão sob CC BY 4.0. As minutas-padrão e os workflows servidos pelo conector TOTEM não têm licença aberta e não estão neste repositório. Você pode usar e adaptar as minutas no seu próprio trabalho jurídico, sem custo, pelo conector. Não é permitido revender nem redistribuir as minutas, no todo ou em parte. A marca TOTEM não está licenciada. Itens de terceiros seguem a licença de cada projeto, indicada no `catalogo.json`.
