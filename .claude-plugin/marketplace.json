@@ -88,6 +88,31 @@
         "CFOAB",
         "aceite"
       ]
+    },
+    {
+      "name": "timesheet",
+      "source": "./plugins/timesheet",
+      "description": "Monta o timesheet do dia ou da semana a partir da agenda e dos e-mails: horas por cliente e por caso, numa planilha CSV para importar no sistema do escritório. Não inventa horas e marca como \"a confirmar\" o que estiver em dúvida.",
+      "version": "0.1.0",
+      "category": "gestao-do-escritorio",
+      "keywords": [
+        "timesheet",
+        "horas",
+        "faturamento",
+        "gestão do escritório"
+      ]
+    },
+    {
+      "name": "texto-sem-cara-de-ia",
+      "source": "./plugins/texto-sem-cara-de-ia",
+      "description": "Revisa peça, parecer, contrato, e-mail ou post jurídico e tira a cara de texto de IA, sem mexer em números, artigos, valores, datas e citações.",
+      "version": "0.1.0",
+      "category": "qualquer-area",
+      "keywords": [
+        "redação jurídica",
+        "linguagem simples",
+        "revisão de texto"
+      ]
     }
   ]
 }

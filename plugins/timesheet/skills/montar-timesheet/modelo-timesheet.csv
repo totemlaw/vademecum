@@ -1,0 +1,2 @@
+data;cliente;caso;atividade;inicio;fim;duracao;faturavel;fonte;status;observacao
+2026-12-15;Cliente Exemplo Ltda.;Contrato de fornecimento;Reunião com o cliente sobre a minuta do contrato;10:00;11:00;01:00;sim;agenda;confirmado;

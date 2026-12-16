@@ -1,0 +1,1044 @@
+{
+  "nome": "Observatório da IA na Justiça",
+  "criterio": "citação inexistente",
+  "atualizado_em": "2026-12-16",
+  "licenca": "CC BY 4.0",
+  "total": 92,
+  "casos": [
+    {
+      "tribunal": "TJDFT",
+      "numero_processo": "0736963-23.2025.8.07.0000",
+      "data_decisao": "2026-11-19",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes e conteúdo falso atribuído a julgados reais na peça.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://pje2i.tjdft.jus.br/pje/Processo/ConsultaDocumento/listView.seam?x=26111817542670400000083089938"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJSE",
+      "numero_processo": "0000158-77.2026.8.25.0000",
+      "data_decisao": "2026-11-12",
+      "o_que_a_decisao_apontou": "A decisão apontou precedente inexistente, possivelmente gerado por IA, e não puniu a parte leiga pela falha.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://www.tjse.jus.br/tjnet/consultas/internet/respnumprocesso.wsp?tmp.npro=202600116090"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJPB",
+      "numero_processo": "0806241-03.2025.8.15.2001",
+      "data_decisao": "2026-11-12",
+      "o_que_a_decisao_apontou": "A decisão concluiu que a peça criou uma tese jurídica fictícia para tentar induzir o juiz a erro.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://pje.tjpb.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26111108454796700000161934185"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJES",
+      "numero_processo": "0013126-56.2017.8.08.0024",
+      "data_decisao": "2026-11-09",
+      "o_que_a_decisao_apontou": "A decisão reconheceu precedente inexistente atribuído a IA, tratou como erro material corrigido e afastou a má-fé.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://pje.tjes.jus.br/pje2g/Processo/ConsultaDocumento/listView.seam?x=26101614484478200000021955522"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJDFT",
+      "numero_processo": "0714843-80.2025.8.07.0001",
+      "data_decisao": "2026-11-06",
+      "o_que_a_decisao_apontou": "O acórdão manteve a multa por 13 precedentes não localizados e ligou o erro ao uso de IA.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://pje2i.tjdft.jus.br/pje/Processo/ConsultaDocumento/listView.seam?x=26110509480021000000087169815"
+        }
+      ],
+      "nota_data": "último dia da sessão virtual"
+    },
+    {
+      "tribunal": "TJSP",
+      "numero_processo": "1083006-39.2024.8.26.0100",
+      "data_decisao": "2026-11-05",
+      "o_que_a_decisao_apontou": "A decisão apontou 22 precedentes inexistentes na apelação e ligou o erro ao uso de IA.",
+      "links": []
+    },
+    {
+      "tribunal": "TJSP",
+      "numero_processo": "1001186-67.2022.8.26.0326",
+      "data_decisao": "2026-10-19",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes e conteúdo falso atribuído a julgados reais na peça.",
+      "links": []
+    },
+    {
+      "tribunal": "TJMA",
+      "numero_processo": "0800356-24.2026.8.10.0154",
+      "data_decisao": "2026-10-15",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes e conteúdo falso atribuído a julgados reais na peça e ligou o erro ao uso de IA.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://pje2.tjma.jus.br:443/pje2g/Processo/ConsultaDocumento/listView.seam?x=26101414480801700000056548723"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJPR",
+      "numero_processo": "0000622-06.2026.8.16.0145",
+      "data_decisao": "2026-10-09",
+      "o_que_a_decisao_apontou": "A decisão registrou que o próprio autor admitiu que a ementa atribuída a um REsp saiu de falha de IA.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://projudi.tjpr.jus.br/projudi/processo/validacaoDocumentos.do?_tj=8a6c53f8698c7ff7826b4c776d71316d1925abc508bbf0c37395a1a670526233220c14d049245f3b0fa05828f4e081558858697fb7f3b2d7"
+        }
+      ]
+    },
+    {
+      "tribunal": "TRT12",
+      "numero_processo": "0000442-16.2026.5.12.0027",
+      "data_decisao": "2026-10-08",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes, texto de lei errado ou inexistente e súmulas ou orientações com texto alterado na peça, e ligou o erro ao uso de IA.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://pje.trt12.jus.br/pjekz/validacao/26100713493216900000038509837?instancia=2"
+        }
+      ]
+    },
+    {
+      "tribunal": "TRT1",
+      "numero_processo": "0101439-84.2025.5.01.0047",
+      "data_decisao": "2026-10-08",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça e ligou o erro ao uso de IA.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://pje.trt1.jus.br/pjekz/validacao/26100709342983300000152551166?instancia=2"
+        }
+      ]
+    },
+    {
+      "tribunal": "STJ",
+      "numero_processo": "0096701-31.2025.8.16.0000",
+      "data_decisao": "2026-10-02",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça e ligou o erro ao uso de IA.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://processo.stj.jus.br/processo/dj/documento/?seq_documento=60487692&data_pesquisa=05/10/2026&versao=impressao&nu_seguimento=00001&tipo_documento=documento"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJMS",
+      "numero_processo": "1415400-54.2026.8.12.0000",
+      "data_decisao": "2026-10-01",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes, texto de lei errado ou inexistente e juízes fictícios na peça.",
+      "links": []
+    },
+    {
+      "tribunal": "TJMS",
+      "numero_processo": "1417473-96.2026.8.12.0000",
+      "data_decisao": "2026-09-30",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes e conteúdo falso atribuído a julgados reais na peça e ligou o erro ao uso de IA.",
+      "links": []
+    },
+    {
+      "tribunal": "TRT23",
+      "numero_processo": "0000490-83.2024.5.23.0141",
+      "data_decisao": "2026-09-28",
+      "o_que_a_decisao_apontou": "A decisão apontou jurisprudência inexistente, ligada a uso de IA sem revisão, e advertiu o advogado sem aplicar multa.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://pje.trt23.jus.br/pjekz/validacao/26092509253103400000019860933?instancia=2"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJPR",
+      "numero_processo": "0022190-54.2025.8.16.0035",
+      "data_decisao": "2026-09-23",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://projudi.tjpr.jus.br/projudi/processo/validacaoDocumentos.do?_tj=8a6c53f8698c7ff7826b4c776d71316d1925abc508bbf0c37395a1a6705262337764bd2d6774698340e6bb80a3658b042e1011c1c56cc5c6"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJRJ",
+      "numero_processo": "0810348-31.2022.8.19.0014",
+      "data_decisao": "2026-09-18",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://www3.tjrj.jus.br/gedcacheweb/default.aspx?UZIP=1&GEDID=000473B0CB6B3101E5CE922DF427FD1D830AC51B27293D14"
+        }
+      ]
+    },
+    {
+      "tribunal": "TRT1",
+      "numero_processo": "0100386-21.2024.5.01.0462",
+      "data_decisao": "2026-09-16",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça e ligou o erro ao uso de IA.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://pje.trt1.jus.br/pjekz/validacao/26091515450069600000150964719?instancia=2"
+        }
+      ]
+    },
+    {
+      "tribunal": "TRT2",
+      "numero_processo": "1000990-96.2025.5.02.0072",
+      "data_decisao": "2026-08-31",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça e ligou o erro ao uso de IA.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://pje.trt2.jus.br/pjekz/validacao/26082813165012300000310105866?instancia=2"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJRJ",
+      "numero_processo": "0035793-87.2026.8.19.0000",
+      "data_decisao": "2026-08-25",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça e ligou o erro ao uso de IA.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://www3.tjrj.jus.br/gedcacheweb/default.aspx?UZIP=1&GEDID=0004A94E31A94EDAA955FA13C485299952BAC51B1A446217"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJSP",
+      "numero_processo": "2117661-58.2026.8.26.0000",
+      "data_decisao": "2026-08-19",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça.",
+      "links": []
+    },
+    {
+      "tribunal": "TRT12",
+      "numero_processo": "0001228-22.2025.5.12.0051",
+      "data_decisao": "2026-08-14",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça e ligou o erro ao uso de IA.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://pje.trt12.jus.br/pjekz/validacao/26081315530085200000037527466?instancia=2"
+        }
+      ]
+    },
+    {
+      "tribunal": "TRF1",
+      "numero_processo": "1004978-87.2022.4.01.3000",
+      "data_decisao": "2026-08-14",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://pje1g.trf1.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26081113204249000002193664416"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJDFT",
+      "numero_processo": "0709279-89.2026.8.07.0000",
+      "data_decisao": "2026-08-10",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça e ligou o erro ao uso de IA.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://pje2i.tjdft.jus.br/pje/Processo/ConsultaDocumento/listView.seam?x=26080619445985100000081636337"
+        }
+      ]
+    },
+    {
+      "tribunal": "TRT1",
+      "numero_processo": "0100236-51.2025.5.01.0059",
+      "data_decisao": "2026-08-07",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça e ligou o erro ao uso de IA.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://pje.trt1.jus.br/pjekz/validacao/26080616045407700000148425763?instancia=2"
+        }
+      ]
+    },
+    {
+      "tribunal": "STJ",
+      "numero_processo": "5008767-70.2025.4.02.0000",
+      "data_decisao": "2026-08-05",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça e ligou o erro ao uso de IA.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://processo.stj.jus.br/processo/dj/documento/?seq_documento=58798235&data_pesquisa=06/08/2026&versao=impressao&nu_seguimento=00001&tipo_documento=documento"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJPE",
+      "numero_processo": "0004298-25.2023.8.17.3350",
+      "data_decisao": "2026-08-03",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça e ligou o erro ao uso de IA.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://pje.cloud.tjpe.jus.br:443/2g/Processo/ConsultaDocumento/listView.seam?x=26072420550468400000058577227"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJSP",
+      "numero_processo": "1044984-75.2025.8.26.0002",
+      "data_decisao": "2026-07-23",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes e conteúdo falso atribuído a julgados reais na peça.",
+      "links": []
+    },
+    {
+      "tribunal": "TRT16",
+      "numero_processo": "0016444-08.2025.5.16.0020",
+      "data_decisao": "2026-07-16",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://pje.trt16.jus.br/pjekz/validacao/26071512521212800000012195644?instancia=2"
+        }
+      ]
+    },
+    {
+      "tribunal": "TRT3",
+      "numero_processo": "0011084-57.2025.5.03.0181",
+      "data_decisao": "2026-07-14",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça e ligou o erro ao uso de IA.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://pje.trt3.jus.br/pjekz/validacao/26071314183697200000150580782?instancia=2"
+        },
+        {
+          "rotulo": "Decisão posterior (embargos)",
+          "url": "https://pje.trt3.jus.br/pjekz/validacao/26082417305741800000152971269?instancia=2"
+        }
+      ],
+      "depois": {
+        "data": "2026-08-25",
+        "texto": "Depois: nos embargos de declaração julgados em 19/08/2026 e publicados no DJEN em 25/08/2026, a 11ª Turma do TRT3 tirou a multa por litigância de má-fé e o envio de ofícios à OAB."
+      }
+    },
+    {
+      "tribunal": "TJSC",
+      "numero_processo": "5009417-38.2026.8.24.0000",
+      "data_decisao": "2026-07-08",
+      "o_que_a_decisao_apontou": "O tribunal manteve a multa porque o trecho citado não correspondia ao julgamento indicado como fonte.",
+      "links": [
+        {
+          "rotulo": "Inteiro teor do TJSC",
+          "url": "https://eprocwebcon.tjsc.jus.br/consulta1g/externo_controlador.php?acao=jurisprudencia@jurisprudencia%2Fdownload_inteiro_teor&id_jurisprudencia=321783614549005018735834566243"
+        },
+        {
+          "rotulo": "Notícia do TJSC",
+          "url": "https://www.tjsc.jus.br/web/imprensa/-/tjsc-mantem-multa-por-uso-de-jurisprudencia-ficticia-gerada-com-o-auxilio-de-ia"
+        }
+      ],
+      "nota_data": "embargos de declaração julgados em 09/09/2026"
+    },
+    {
+      "tribunal": "TRT11",
+      "numero_processo": "0000383-34.2025.5.11.0013",
+      "data_decisao": "2026-07-07",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça e ligou o erro ao uso de IA.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://pje.trt11.jus.br/pjekz/validacao/26070607294969500000016670347?instancia=2"
+        }
+      ]
+    },
+    {
+      "tribunal": "TRT10",
+      "numero_processo": "0000923-45.2025.5.10.0002",
+      "data_decisao": "2026-06-24",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça e ligou o erro ao uso de IA.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://pje.trt10.jus.br/pjekz/validacao/26062310165999100000026602613?instancia=2"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJAM",
+      "numero_processo": "0036079-89.2026.8.04.1000",
+      "data_decisao": "2026-06-23",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça e associou o erro a possível uso de IA.",
+      "links": []
+    },
+    {
+      "tribunal": "TJAP",
+      "numero_processo": "6031662-42.2025.8.03.0001",
+      "data_decisao": "2026-06-23",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça e ligou o erro ao uso de IA.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://pje.tjap.jus.br/1g//Processo/ConsultaDocumento/listView.seam?x=26021420331439800000025521270"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJSP",
+      "numero_processo": "2057948-55.2026.8.26.0000",
+      "data_decisao": "2026-06-09",
+      "o_que_a_decisao_apontou": "O acórdão apontou jurisprudência inexistente favorável à tese do recurso e indícios de uso de IA sem supervisão.",
+      "links": [],
+      "nota_data": "data em que o acórdão saiu no DJEN"
+    },
+    {
+      "tribunal": "TJPR",
+      "numero_processo": "0004229-72.2025.8.16.0109",
+      "data_decisao": "2026-06-03",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça e associou o erro a possível uso de IA.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://projudi.tjpr.jus.br/projudi/processo/validacaoDocumentos.do?_tj=8a6c53f8698c7ff7826b4c776d71316d1925abc508bbf0c37395a1a6705262336f71251f0de5844b2a6ede91b50db49b8b7f724ec3ea9f0e"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJDFT",
+      "numero_processo": "0752907-65.2025.8.07.0000",
+      "data_decisao": "2026-05-29",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça e ligou o erro ao uso de IA.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://pje2i.tjdft.jus.br/pje/Processo/ConsultaDocumento/listView.seam?x=26052718323422800000078613442"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJPR",
+      "numero_processo": "0108267-74.2025.8.16.0000",
+      "data_decisao": "2026-05-16",
+      "o_que_a_decisao_apontou": "O acórdão aplicou multa pelo uso de IA sem o devido cuidado na peça e mandou ofício à OAB/PR.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://projudi.tjpr.jus.br/projudi/processo/validacaoDocumentos.do?_tj=8a6c53f8698c7ff7826b4c776d71316d1925abc508bbf0c37395a1a67052623398d9cb87bda00076f3baf9691a4747a7c67218770b8d7e80"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJPR",
+      "numero_processo": "0052185-78.2025.8.16.0014",
+      "data_decisao": "2026-05-15",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://projudi.tjpr.jus.br/projudi/processo/validacaoDocumentos.do?_tj=8a6c53f8698c7ff7826b4c776d71316d1925abc508bbf0c37395a1a67052623308ce057590c951d302d7bd1587ec9630bfc87588463ba6dd"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJSP",
+      "numero_processo": "1001904-24.2024.8.26.0543",
+      "data_decisao": "2026-05-14",
+      "o_que_a_decisao_apontou": "O acórdão apontou texto legal e doutrina inexistentes e aparente uso abusivo de IA generativa.",
+      "links": [],
+      "nota_data": "data em que o acórdão saiu no DJEN; sessão virtual pautada para 05/05/2026"
+    },
+    {
+      "tribunal": "TJSP",
+      "numero_processo": "1002499-92.2024.8.26.0326",
+      "data_decisao": "2026-05-14",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça.",
+      "links": []
+    },
+    {
+      "tribunal": "TRT6",
+      "numero_processo": "0000433-19.2025.5.06.0201",
+      "data_decisao": "2026-05-08",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://pje.trt6.jus.br/pjekz/validacao/26050715541221000000051514027?instancia=2"
+        }
+      ]
+    },
+    {
+      "tribunal": "TRF3",
+      "numero_processo": "5013085-69.2025.4.03.0000",
+      "data_decisao": "2026-05-01",
+      "o_que_a_decisao_apontou": "O tribunal apontou que a petição trazia texto de lei alterado e julgados inexistentes gerados por IA.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://web.trf3.jus.br/acordaos/Acordao/BuscarDocumentoPje/369450469"
+        }
+      ],
+      "nota_data": "acórdão do agravo interno, que passou a multa do advogado para a parte"
+    },
+    {
+      "tribunal": "TJRJ",
+      "numero_processo": "0017255-58.2026.8.19.0000",
+      "data_decisao": "2026-04-01",
+      "o_que_a_decisao_apontou": "O relator tratou a citação como alucinação de IA e disse que o advogado tentou induzir o tribunal a erro.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://www3.tjrj.jus.br/gedcacheweb/default.aspx?UZIP=1&GEDID=0004BFE78C6E6F9A5BDCDB7DADEEEAD5E208C51A3F642236"
+        }
+      ],
+      "nota_data": "data em que a decisão saiu no DJEN"
+    },
+    {
+      "tribunal": "TRT12",
+      "numero_processo": "0000372-82.2025.5.12.0043",
+      "data_decisao": "2026-03-27",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça e ligou o erro ao uso de IA.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://pje.trt12.jus.br/pjekz/validacao/26032609305799500000035200181?instancia=2"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJSP",
+      "numero_processo": "2302477-15.2025.8.26.0000",
+      "data_decisao": "2026-03-27",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça e ligou o erro ao uso de IA.",
+      "links": []
+    },
+    {
+      "tribunal": "TJPR",
+      "numero_processo": "0008288-08.2025.8.16.0173",
+      "data_decisao": "2026-03-20",
+      "o_que_a_decisao_apontou": "A decisão tratou a citação falsa como violação da boa-fé, possivelmente causada por uso de IA sem revisão humana.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://projudi.tjpr.jus.br/projudi/processo/validacaoDocumentos.do?_tj=8a6c53f8698c7ff7826b4c776d71316d1925abc508bbf0c37395a1a670526233c6d2c5d0cbb781cf5662762869b3f5d458a07c6c86715fc4"
+        }
+      ]
+    },
+    {
+      "tribunal": "TRT12",
+      "numero_processo": "0000827-67.2025.5.12.0004",
+      "data_decisao": "2026-03-20",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes, texto de lei errado ou inexistente e súmulas ou orientações com texto alterado na peça, e ligou o erro ao uso de IA.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://pje.trt12.jus.br/pjekz/validacao/26031914371307200000035112736?instancia=2"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJSP",
+      "numero_processo": "1057095-91.2025.8.26.0002",
+      "data_decisao": "2026-03-17",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça.",
+      "links": []
+    },
+    {
+      "tribunal": "TJRO",
+      "numero_processo": "7003578-83.2025.8.22.0001",
+      "data_decisao": "2026-03-06",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://pjesg.tjro.jus.br/pje/Processo/ConsultaDocumento/listView.seam?x=26030513204700000000030791307"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJES",
+      "numero_processo": "5003204-29.2023.8.08.0012",
+      "data_decisao": "2026-03-02",
+      "o_que_a_decisao_apontou": "A decisão registrou que a advogada admitiu que a IA gerou precedentes inexistentes na peça.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://pje.tjes.jus.br/pje/Processo/ConsultaDocumento/listView.seam?x=26022417581051400000083720130"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJCE",
+      "numero_processo": "3012711-38.2023.8.06.0001",
+      "data_decisao": "2026-02-27",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://pje.tjce.jus.br:443/pje2grau/Processo/ConsultaDocumento/listView.seam?x=26022616452795300000034100857"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJPE",
+      "numero_processo": "0006275-12.2025.8.17.8223",
+      "data_decisao": "2026-02-24",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça e ligou o erro ao uso de IA.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://pje.cloud.tjpe.jus.br:443/1g/Processo/ConsultaDocumento/listView.seam?x=26021910045183700000224346353"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJPR",
+      "numero_processo": "0001666-61.2024.8.16.0135",
+      "data_decisao": "2026-02-20",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://projudi.tjpr.jus.br/projudi/processo/validacaoDocumentos.do?_tj=8a6c53f8698c7ff7826b4c776d71316d1925abc508bbf0c37395a1a6705262330adacdf9a675d7f9d390b99b86d97781498d97c75fd980b5"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJPR",
+      "numero_processo": "0017555-98.2022.8.16.0014",
+      "data_decisao": "2026-02-18",
+      "o_que_a_decisao_apontou": "A decisão apontou julgados inexistentes na peça e advertiu o advogado sobre o possível mau uso de IA.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://projudi.tjpr.jus.br/projudi/processo/validacaoDocumentos.do?_tj=8a6c53f8698c7ff7826b4c776d71316d1925abc508bbf0c37395a1a6705262339cc1197b01074bbea58271469d5efd675490bc60a09d6247"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJDFT",
+      "numero_processo": "0709939-08.2025.8.07.0004",
+      "data_decisao": "2026-02-16",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça e ligou o erro ao uso de IA.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://pje2i.tjdft.jus.br/pje/Processo/ConsultaDocumento/listView.seam?x=26021213402201700000075684849"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJMS",
+      "numero_processo": "0900057-91.2025.8.12.0006",
+      "data_decisao": "2026-02-13",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça e ligou o erro ao uso de IA.",
+      "links": []
+    },
+    {
+      "tribunal": "TRT12",
+      "numero_processo": "0001564-39.2024.5.12.0058",
+      "data_decisao": "2026-02-13",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça e ligou o erro ao uso de IA.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://pje.trt12.jus.br/pjekz/validacao/26021211204673000000034530203?instancia=2"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJPR",
+      "numero_processo": "0005342-43.2025.8.16.0018",
+      "data_decisao": "2026-02-13",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://projudi.tjpr.jus.br/projudi/processo/validacaoDocumentos.do?_tj=8a6c53f8698c7ff7826b4c776d71316d1925abc508bbf0c37395a1a6705262332fbef56989b97906aaa92f3f41d3db520000eba258cad91a"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJPA",
+      "numero_processo": "0839351-81.2022.8.14.0301",
+      "data_decisao": "2026-02-05",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça e associou o erro a possível uso de IA.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://pje.tjpa.jus.br:443/pje-2g/Processo/ConsultaDocumento/listView.seam?x=26020413592681200000032263869"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJSP",
+      "numero_processo": "2206069-59.2025.8.26.0000",
+      "data_decisao": "2026-01-22",
+      "o_que_a_decisao_apontou": "O acórdão ligou a jurisprudência inexistente ao uso indevido de IA e disse que não foi mero equívoco.",
+      "links": [],
+      "nota_data": "data em que o acórdão saiu no DJEN"
+    },
+    {
+      "tribunal": "TJPR",
+      "numero_processo": "0001356-90.2025.8.16.0112",
+      "data_decisao": "2025-12-18",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://projudi.tjpr.jus.br/projudi/processo/validacaoDocumentos.do?_tj=8a6c53f8698c7ff7826b4c776d71316d1925abc508bbf0c37395a1a67052623318bcabb808daf1d94925620c9d0a0134eaa1e6a6ae4fd48d"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJPR",
+      "numero_processo": "0002118-93.2024.8.16.0063",
+      "data_decisao": "2025-12-17",
+      "o_que_a_decisao_apontou": "A decisão apontou jurisprudência inexistente na peça e associou o erro a possível uso de IA.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://projudi.tjpr.jus.br/projudi/processo/validacaoDocumentos.do?_tj=8a6c53f8698c7ff7826b4c776d71316d1925abc508bbf0c37395a1a6705262337b67bde5a2aa598b5930c4156b22bf70f91ced5fb8849859"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJMT",
+      "numero_processo": "1021485-74.2024.8.11.0015",
+      "data_decisao": "2025-12-15",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça e ligou o erro ao uso de IA.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://pje2.tjmt.jus.br/pje2/Processo/ConsultaDocumento/listView.seam?x=25121217263032600000332529296"
+        }
+      ]
+    },
+    {
+      "tribunal": "TRT12",
+      "numero_processo": "0001877-06.2024.5.12.0056",
+      "data_decisao": "2025-12-05",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes, texto de lei errado ou inexistente, súmulas ou orientações com texto alterado e conteúdo falso atribuído a julgados reais na peça.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://pje.trt12.jus.br/pjekz/validacao/25120408200940600000033859586?instancia=2"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJSP",
+      "numero_processo": "2167185-58.2025.8.26.0000",
+      "data_decisao": "2025-12-05",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça e associou o erro a possível uso de IA.",
+      "links": []
+    },
+    {
+      "tribunal": "TJPB",
+      "numero_processo": "0876076-15.2024.8.15.2001",
+      "data_decisao": "2025-11-25",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://pjesg.tjpb.jus.br:443/pje2g/Processo/ConsultaDocumento/listView.seam?x=25112012001790200000038881194"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJCE",
+      "numero_processo": "0204424-77.2024.8.06.0112",
+      "data_decisao": "2025-11-18",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes e doutrina inexistente na peça.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://pje.tjce.jus.br:443/pje2grau/Processo/ConsultaDocumento/listView.seam?x=25102217521335400000029849272"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJSP",
+      "numero_processo": "0115672-62.2025.8.26.9061",
+      "data_decisao": "2025-11-05",
+      "o_que_a_decisao_apontou": "A decisão apontou que a peça citou julgamento de uma turma recursal que não existe.",
+      "links": []
+    },
+    {
+      "tribunal": "TJPR",
+      "numero_processo": "0007207-20.2025.8.16.0045",
+      "data_decisao": "2025-10-31",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes e texto de lei errado ou inexistente na peça.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://projudi.tjpr.jus.br/projudi/processo/validacaoDocumentos.do?_tj=8a6c53f8698c7ff7826b4c776d71316d1925abc508bbf0c37395a1a670526233f83006794531aad28a820cec18ec419685cf61f73e59c8a9"
+        }
+      ]
+    },
+    {
+      "tribunal": "TRF3",
+      "numero_processo": "5003078-83.2024.4.03.6327",
+      "data_decisao": "2025-10-13",
+      "o_que_a_decisao_apontou": "A decisão apontou que um tema da TNU e um REsp, na redação citada no recurso, não existem.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=25100820464973000000335590770"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJDFT",
+      "numero_processo": "0732776-21.2025.8.07.0016",
+      "data_decisao": "2025-10-13",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://pje2i.tjdft.jus.br/pje/Processo/ConsultaDocumento/listView.seam?x=25100913490114900000073408911"
+        }
+      ]
+    },
+    {
+      "tribunal": "TRT12",
+      "numero_processo": "0001828-19.2024.5.12.0038",
+      "data_decisao": "2025-10-09",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://pje.trt12.jus.br/pjekz/validacao/25100807493598100000032959724?instancia=2"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJPR",
+      "numero_processo": "0014935-72.2018.8.16.0170",
+      "data_decisao": "2025-10-02",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça e ligou o erro ao uso de IA.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://projudi.tjpr.jus.br/projudi/processo/validacaoDocumentos.do?_tj=8a6c53f8698c7ff7826b4c776d71316d1925abc508bbf0c37395a1a670526233ec76176f7513f2167140aefed8e87d60b2a3ee1f92a37beb"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJCE",
+      "numero_processo": "0201141-66.2023.8.06.0052",
+      "data_decisao": "2025-09-19",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://esaj.tjce.jus.br/cdje"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJSC",
+      "numero_processo": "5059805-76.2025.8.24.0000",
+      "data_decisao": "2025-09-16",
+      "o_que_a_decisao_apontou": "O acórdão apontou precedentes falsos e indícios de uso de IA, e aplicou multa.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://eproc2g.tjsc.jus.br/eproc/externo_controlador.php?acao=consulta_publica_documento&numProcesso=50598057620258240000&idDocumento=321758572561697742269719605878&hash=1d93d50704ee3c37df1a0199efec54ac201f8e685c83eb120b38fae02b2a5f60"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJDFT",
+      "numero_processo": "0700788-73.2025.8.07.0018",
+      "data_decisao": "2025-09-11",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://pje2i.tjdft.jus.br/pje/Processo/ConsultaDocumento/listView.seam?x=25091017063984000000072463917"
+        }
+      ]
+    },
+    {
+      "tribunal": "TRT2",
+      "numero_processo": "1001467-35.2024.5.02.0467",
+      "data_decisao": "2025-09-03",
+      "o_que_a_decisao_apontou": "O acórdão apontou ementas inventadas, atribuídas a um julgador inexistente e a ministros do TST.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://pje.trt2.jus.br/pjekz/validacao/25090316434086700000275532626?instancia=2"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJPR",
+      "numero_processo": "0009653-12.2017.8.16.0001",
+      "data_decisao": "2025-08-28",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça e ligou o erro ao uso de IA.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://projudi.tjpr.jus.br/projudi/processo/validacaoDocumentos.do?_tj=8a6c53f8698c7ff7826b4c776d71316d1925abc508bbf0c37395a1a670526233feebf12217cfdd176751e15cb4f357d532532627f0c425c9"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJSP",
+      "numero_processo": "1016142-04.2024.8.26.0008",
+      "data_decisao": "2025-08-27",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça e ligou o erro ao uso de IA.",
+      "links": []
+    },
+    {
+      "tribunal": "TJPR",
+      "numero_processo": "0005212-19.2024.8.16.0170",
+      "data_decisao": "2025-08-27",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://projudi.tjpr.jus.br/projudi/processo/validacaoDocumentos.do?_tj=8a6c53f8698c7ff7826b4c776d71316d1925abc508bbf0c37395a1a67052623343ab947f6ff09e063a77e5dd9d6a0ac81926667922b016c9"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJPR",
+      "numero_processo": "0034354-93.2025.8.16.0021",
+      "data_decisao": "2025-08-22",
+      "o_que_a_decisao_apontou": "A decisão apontou que o número do processo citado como precedente não existe.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://projudi.tjpr.jus.br/projudi/processo/validacaoDocumentos.do?_tj=8a6c53f8698c7ff7826b4c776d71316d1925abc508bbf0c37395a1a670526233e815f0c0b6ded40055e4db1d38081473f4ce9721f541e88f"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJSC",
+      "numero_processo": "0014674-13.2006.8.24.0039",
+      "data_decisao": "2025-08-19",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça e ligou o erro ao uso de IA.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://eproc1g.tjsc.jus.br/eproc/externo_controlador.php?acao=consulta_publica_documento&numProcesso=00146741320068240039&idDocumento=311755525144675499920229624458&hash=0df62225ce0941bc182601a6a4dd83019b043f915018ac912cb40489026ffb04"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJSP",
+      "numero_processo": "2163204-21.2025.8.26.0000",
+      "data_decisao": "2025-07-30",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça.",
+      "links": []
+    },
+    {
+      "tribunal": "TJSP",
+      "numero_processo": "1106363-51.2024.8.26.0002",
+      "data_decisao": "2025-07-21",
+      "o_que_a_decisao_apontou": "O acórdão apontou precedentes inexistentes no recurso, e o apelante admitiu uso de IA sem verificação.",
+      "links": [],
+      "nota_data": "data em que o acórdão saiu no DJEN"
+    },
+    {
+      "tribunal": "TJPR",
+      "numero_processo": "0075185-52.2025.8.16.0000",
+      "data_decisao": "2025-07-11",
+      "o_que_a_decisao_apontou": "A decisão apontou citações com número inexistente ou com redação diferente da atribuída na peça.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://projudi.tjpr.jus.br/projudi/processo/validacaoDocumentos.do?_tj=8a6c53f8698c7ff7826b4c776d71316d1925abc508bbf0c37395a1a6705262332433a92c44afc6e4ffc46024b0a476f54aac10a440474055"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJPR",
+      "numero_processo": "0032636-27.2025.8.16.0000",
+      "data_decisao": "2025-06-25",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça e ligou o erro ao uso de IA.",
+      "links": [
+        {
+          "rotulo": "Acórdão do TJPR",
+          "url": "https://portal.tjpr.jus.br/jurisprudencia/j/4100000032876741/Ac%C3%B3rd%C3%A3o-0032636-"
+        },
+        {
+          "rotulo": "Decisão do STJ",
+          "url": "https://processo.stj.jus.br/processo/dj/documento/?seq_documento=57621598&data_pesquisa=16%2F06%2F2026&versao=impressao&nu_seguimento=00001&tipo_documento=documento"
+        }
+      ],
+      "nota_data": "acórdão da 15ª Câmara Cível; o caso seguiu para o STJ"
+    },
+    {
+      "tribunal": "TJPR",
+      "numero_processo": "0002062-61.2025.8.16.0019",
+      "data_decisao": "2025-04-11",
+      "o_que_a_decisao_apontou": "O acórdão apontou que todas as jurisprudências da peça, 43 julgados, foram criadas por IA.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://portal.tjpr.jus.br/jurisprudencia/j/4100000031991241/Ac%C3%B3rd%C3%A3o-0002062-61.2025.8.16.0019"
+        }
+      ],
+      "nota_data": "último dia da sessão virtual"
+    },
+    {
+      "tribunal": "TJMG",
+      "numero_processo": "5000064-10.2024.8.13.0433",
+      "data_decisao": "2025-03-25",
+      "o_que_a_decisao_apontou": "A decisão apontou citações erradas e até fictícias de dispositivos da Constituição e associou o erro a possível uso de IA.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://pje.tjmg.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=25032411010064200010413065395"
+        }
+      ]
+    },
+    {
+      "tribunal": "TRT13",
+      "numero_processo": "0001164-60.2024.5.13.0005",
+      "data_decisao": "2025-03-14",
+      "o_que_a_decisao_apontou": "A decisão apontou precedentes inexistentes na peça e associou o erro a possível uso de IA.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://pje.trt13.jus.br/pjekz/validacao/25031307210851100000013938079?instancia=2"
+        }
+      ]
+    },
+    {
+      "tribunal": "TJPR",
+      "numero_processo": "0002369-72.2024.8.16.9000",
+      "data_decisao": "2024-08-15",
+      "o_que_a_decisao_apontou": "A decisão apontou precedente inexistente e não aceitou a justificativa do advogado de que a culpa era do ChatGPT.",
+      "links": [
+        {
+          "rotulo": "Decisão",
+          "url": "https://projudi.tjpr.jus.br/projudi/processo/validacaoDocumentos.do?_tj=8a6c53f8698c7ff7826b4c776d71316d1925abc508bbf0c37395a1a67052623390b094aa70642f07ac5c6d0f91711af558232deca200e653"
+        }
+      ]
+    }
+  ]
+}

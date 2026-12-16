@@ -16,14 +16,20 @@ Para instalar no Claude Code: `/plugin marketplace add totemlaw/vademecum`. O ca
 - [checar-conflito](plugins/conflito-de-interesse/skills/checar-conflito/SKILL.md): checagem preliminar de conflito de interesses contra a lista do próprio escritório.
 - [cotar-e-propor](plugins/cotacao-proposta/skills/cotar-e-propor/SKILL.md): honorários pela tabela do escritório e proposta pronta para enviar.
 - [montar-contrato](plugins/contrato-honorarios-ia/skills/montar-contrato/SKILL.md): contrato de honorários com cláusula de IA (Recomendação CFOAB nº 001/2024) e registro do aceite.
+- [revisar-texto](plugins/texto-sem-cara-de-ia/skills/revisar-texto/SKILL.md): tira a cara de texto de IA de peça, parecer, contrato, e-mail ou post, sem mexer em números, artigos, valores, datas e citações.
+- [montar-timesheet](plugins/timesheet/skills/montar-timesheet/SKILL.md): horas por cliente e por caso a partir da agenda e dos e-mails, em CSV para importar no sistema do escritório.
 
 ## Workflows
 
-- [workflows-totem](workflows/README.md): 144 workflows jurídicos (15 tabulares, 129 assistentes) em 17 áreas, servidos pelo conector https://mcp.totemlaw.ai/mcp. Lista com id em workflows/catalogo-workflows.json.
+- [workflows-totem](workflows/README.md): 144 workflows jurídicos (15 tabulares, 129 assistentes) em 5 áreas: Contencioso, Consultivo e contratos, Societário, Imobiliário e Gestão do escritório, servidos pelo conector https://mcp.totemlaw.ai/mcp. Lista com id em workflows/catalogo-workflows.json.
+
+## Monte a sua ferramenta
+
+- [ferramentas](ferramentas/README.md): 7 frases testadas para o Claude montar ferramentas de escritório em HTML que abrem no navegador (CRM de leads, painel de prazos, contrato de honorários e procuração, controle de honorários, ata da primeira consulta, calculadora de atualização, organizador da pasta do cliente). Lista em ferramentas/ferramentas.json.
 
 ## Minutas-padrão
 
-- minutas-padrao: 114 minutas-padrão em 11 áreas, preenchidas pelo agente através do conector https://mcp.totemlaw.ai/mcp. Não há download dos arquivos.
+- minutas-padrao: 114 minutas-padrão em 4 áreas (Societário, Consultivo e contratos, Imobiliário, Contencioso), preenchidas pelo agente através do conector https://mcp.totemlaw.ai/mcp. Não há download dos arquivos.
 
 ## Conectores
 
@@ -31,11 +37,8 @@ Para instalar no Claude Code: `/plugin marketplace add totemlaw/vademecum`. O ca
 
 ## Dados
 
-- [Placar IA inventou, tribunal puniu](placar/dados/casos-ia.json): decisões brasileiras sobre citações inventadas por IA, com fonte. CC BY 4.0. Metodologia em placar/METODOLOGIA.md.
+- [Observatório da IA na Justiça](placar/dados/observatorio.json): 92 decisões de tribunais brasileiros que apontaram citação inexistente numa peça, com fonte. CC BY 4.0. Metodologia em placar/METODOLOGIA.md.
 
 ## Produtos TOTEM (pagos)
-- TOTEM Radar: due diligence de CNPJ e CPF, disponível agora. Acesso: https://totemlaw.ai/radar
-- TOTEM Arena: simulação de audiência e sentença, beta só por convite. Solicitar convite: https://totemlaw.ai/vademecum (botão "Solicitar convite") ou atendimento@totemlaw.ai
-
-## Parceiro pago (conta própria)
-- Jurisprudência Fundamenta IA: busca de jurisprudência dos tribunais. Pago, com conta própria na Fundamenta IA. Criar conta: {{LINK_FUNDAMENTA}}
+- TOTEM Radar: due diligence de CNPJ e CPF, com mais de 1.000 due diligences já feitas, disponível agora. Acesso: https://totemlaw.ai/radar
+- TOTEM Arena: simulação de audiência e sentença, beta só por convite. Solicitar convite: https://totemlaw.ai/vademecum?utm_source=plugin&utm_campaign=lancamento (botão "Solicitar convite") ou atendimento@totemlaw.ai

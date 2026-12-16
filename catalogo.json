@@ -1,6 +1,6 @@
 {
   "versao": "0.1.0",
-  "atualizado_em": "2026-12-15",
+  "atualizado_em": "2026-12-16",
   "selos": {
     "testado": "A TOTEM rodou e testou.",
     "listado": "Código aberto de terceiros. A TOTEM conferiu a licença, não o funcionamento."
@@ -14,7 +14,15 @@
       "licenca": "Apache-2.0",
       "caminho": "plugins/verificador-citacoes",
       "descricao": "Confere leis, súmulas e processos citados numa peça.",
-      "selo": "testado"
+      "selo": "testado",
+      "areas": [
+        "Contencioso"
+      ],
+      "peca_ao_claude": "Confira todas as citações desta contestação antes de eu protocolar.",
+      "etiquetas": [
+        "Grátis",
+        "Testado por nós"
+      ]
     },
     {
       "nome": "workflows-totem",
@@ -23,8 +31,27 @@
       "categoria": "Vários",
       "licenca": "Apache-2.0",
       "caminho": "workflows",
-      "descricao": "144 workflows jurídicos (15 tabulares e 129 assistentes) em 17 áreas, pelo conector mcp.totemlaw.ai/mcp.",
-      "selo": "testado"
+      "descricao": "144 workflows jurídicos (15 tabulares e 129 assistentes) em 5 áreas, pelo conector mcp.totemlaw.ai/mcp.",
+      "selo": "testado",
+      "areas": [
+        "Contencioso",
+        "Consultivo e contratos",
+        "Societário",
+        "Imobiliário",
+        "Gestão do escritório"
+      ],
+      "peca_ao_claude": "Revise este NDA e marque o que foge do padrão.",
+      "etiquetas": [
+        "Grátis",
+        "Testado por nós"
+      ],
+      "contagem_por_area": {
+        "Contencioso": 51,
+        "Consultivo e contratos": 48,
+        "Societário": 26,
+        "Imobiliário": 17,
+        "Gestão do escritório": 2
+      }
     },
     {
       "nome": "minutas-padrao",
@@ -32,7 +59,24 @@
       "tipo": "minutas",
       "categoria": "Contratos e Societário",
       "acesso": "conector https://mcp.totemlaw.ai/mcp",
-      "descricao": "114 minutas-padrão em 11 áreas, preenchidas pelo agente através do conector TOTEM. Não há download dos arquivos."
+      "descricao": "114 minutas-padrão em 4 áreas, preenchidas pelo agente através do conector TOTEM. Não há download dos arquivos.",
+      "areas": [
+        "Consultivo e contratos",
+        "Societário",
+        "Imobiliário",
+        "Contencioso"
+      ],
+      "peca_ao_claude": "Preencha a minuta-padrão de NDA com os dados deste cliente.",
+      "etiquetas": [
+        "Grátis",
+        "Testado por nós"
+      ],
+      "contagem_por_area": {
+        "Contencioso": 3,
+        "Consultivo e contratos": 48,
+        "Societário": 50,
+        "Imobiliário": 13
+      }
     },
     {
       "nome": "dados-publicos-brasil",
@@ -42,7 +86,15 @@
       "licenca": "Apache-2.0",
       "caminho": "plugins/dados-publicos-brasil",
       "descricao": "Prazos, correção monetária, CNPJ, sanções, licitações e projetos de lei.",
-      "selo": "testado"
+      "selo": "testado",
+      "areas": [
+        "Qualquer área"
+      ],
+      "peca_ao_claude": "Corrija R$ 12.000 pelo IPCA-E desde março de 2022.",
+      "etiquetas": [
+        "Grátis",
+        "Testado por nós"
+      ]
     },
     {
       "nome": "publicidade-oab",
@@ -52,7 +104,15 @@
       "licenca": "Apache-2.0",
       "caminho": "plugins/publicidade-oab",
       "descricao": "Confere site, post ou material do escritório contra o Provimento 205/2021 e o Código de Ética da OAB, item por item, e sugere texto para o que precisa mudar.",
-      "selo": "testado"
+      "selo": "testado",
+      "areas": [
+        "Gestão do escritório"
+      ],
+      "peca_ao_claude": "Confira se este post do escritório no Instagram respeita o Provimento 205.",
+      "etiquetas": [
+        "Grátis",
+        "Testado por nós"
+      ]
     },
     {
       "nome": "conflito-de-interesse",
@@ -62,7 +122,15 @@
       "licenca": "Apache-2.0",
       "caminho": "plugins/conflito-de-interesse",
       "descricao": "Checa conflito de interesse contra a lista de clientes e partes do próprio escritório, com nomes parecidos, CNPJ e CPF informados pelo advogado. A lista fica no computador do escritório.",
-      "selo": "testado"
+      "selo": "testado",
+      "areas": [
+        "Gestão do escritório"
+      ],
+      "peca_ao_claude": "Antes de aceitar este caso, confira conflito com nossa lista de clientes.",
+      "etiquetas": [
+        "Grátis",
+        "Testado por nós"
+      ]
     },
     {
       "nome": "cotacao-proposta",
@@ -72,7 +140,15 @@
       "licenca": "Apache-2.0",
       "caminho": "plugins/cotacao-proposta",
       "descricao": "Calcula o valor de uma demanda pela tabela de honorários do escritório (faixa, urgência, rodadas extras) e monta a proposta em texto e HTML para impressão.",
-      "selo": "testado"
+      "selo": "testado",
+      "areas": [
+        "Gestão do escritório"
+      ],
+      "peca_ao_claude": "Monte a proposta de uma revisão de contrato urgente pela nossa tabela.",
+      "etiquetas": [
+        "Grátis",
+        "Testado por nós"
+      ]
     },
     {
       "nome": "contrato-honorarios-ia",
@@ -82,7 +158,15 @@
       "licenca": "Apache-2.0",
       "caminho": "plugins/contrato-honorarios-ia",
       "descricao": "Monta o contrato de honorários com cláusula de uso de IA conforme a Recomendação CFOAB nº 001/2024 e registra o aceite do cliente com código de verificação.",
-      "selo": "testado"
+      "selo": "testado",
+      "areas": [
+        "Gestão do escritório"
+      ],
+      "peca_ao_claude": "Monte o contrato de honorários deste cliente com a cláusula de uso de IA.",
+      "etiquetas": [
+        "Grátis",
+        "Testado por nós"
+      ]
     },
     {
       "nome": "totem-dados-abertos",
@@ -92,7 +176,15 @@
       "licenca": "Apache-2.0",
       "caminho": "conectores/totem-dados-abertos",
       "descricao": "8 ferramentas: número CNJ, prazo, correção, sanções, licitações, CNPJ, projetos de lei, diários municipais.",
-      "selo": "testado"
+      "selo": "testado",
+      "areas": [
+        "Qualquer área"
+      ],
+      "peca_ao_claude": "Corrija R$ 12.000 pelo IPCA-E desde março de 2022.",
+      "etiquetas": [
+        "Grátis",
+        "Testado por nós"
+      ]
     },
     {
       "nome": "totem",
@@ -101,7 +193,15 @@
       "categoria": "Legislação e jurisprudência",
       "licenca": "uso gratuito",
       "descricao": "Legislação federal, súmulas, base de acórdãos e comunicações do DJEN.",
-      "selo": "testado"
+      "selo": "testado",
+      "areas": [
+        "Qualquer área"
+      ],
+      "peca_ao_claude": "Traga o texto atual do art. 6º do CDC e as súmulas do STJ sobre ele.",
+      "etiquetas": [
+        "Grátis",
+        "Testado por nós"
+      ]
     },
     {
       "nome": "leis-mcp",
@@ -112,7 +212,15 @@
       "aviso": "A base vem de OCR: confira o texto na fonte oficial.",
       "origem": "terceiros",
       "link": "https://github.com/mazulo/leis-mcp",
-      "selo": "listado"
+      "selo": "listado",
+      "areas": [
+        "Qualquer área"
+      ],
+      "peca_ao_claude": "Cite o texto do art. 422 do Código Civil.",
+      "etiquetas": [
+        "Grátis",
+        "Código aberto"
+      ]
     },
     {
       "nome": "br-eli-mcp",
@@ -120,10 +228,18 @@
       "tipo": "conector MCP",
       "categoria": "Legislação",
       "descricao": "Câmara, Senado, LexML e outras fontes abertas, sem chave.",
-      "aviso": "Tem módulo DataJud. Usa a API Pública do DataJud. Pelos termos de uso do CNJ (itens 3.3 e 3.8) e pela Portaria CNJ 160/2020, art. 4º, §§ 2º e 3º, os dados são só para fins não comerciais e é vedada a exploração comercial.",
+      "aviso": "Tem um módulo com dados públicos dos tribunais que só podem ser usados para fins não comerciais (termos de uso do CNJ e Portaria CNJ 160/2020).",
       "origem": "terceiros",
       "link": "https://github.com/matematicsolutions/br-eli-mcp",
-      "selo": "listado"
+      "selo": "listado",
+      "areas": [
+        "Qualquer área"
+      ],
+      "peca_ao_claude": "Busque projetos de lei no Senado sobre inteligência artificial.",
+      "etiquetas": [
+        "Grátis",
+        "Código aberto"
+      ]
     },
     {
       "nome": "bnp-api",
@@ -133,7 +249,15 @@
       "descricao": "Precedentes qualificados do Banco Nacional de Precedentes do CNJ.",
       "origem": "terceiros",
       "link": "https://github.com/georgemarmelstein/bnp-api",
-      "selo": "listado"
+      "selo": "listado",
+      "areas": [
+        "Contencioso"
+      ],
+      "peca_ao_claude": "Há tema repetitivo ou IRDR sobre cobrança de taxa de conveniência?",
+      "etiquetas": [
+        "Grátis",
+        "Código aberto"
+      ]
     },
     {
       "nome": "dados-publicos-mcp",
@@ -144,7 +268,15 @@
       "origem": "terceiros",
       "link": "https://github.com/Licitei/dados-publicos-mcp",
       "selo": "listado",
-      "aviso": "O README fala em AGPL-3.0-only e o arquivo LICENSE em MIT. Até o autor esclarecer, trate como AGPL-3.0: quem modificar e oferecer como serviço pela rede precisa abrir o código modificado."
+      "aviso": "O README fala em AGPL-3.0-only e o arquivo LICENSE em MIT. Até o autor esclarecer, trate como AGPL-3.0: quem modificar e oferecer como serviço pela rede precisa abrir o código modificado.",
+      "areas": [
+        "Consultivo e contratos"
+      ],
+      "peca_ao_claude": "Veja se este fornecedor tem sanção no CEIS ou no CNEP.",
+      "etiquetas": [
+        "Grátis",
+        "Código aberto"
+      ]
     },
     {
       "nome": "lgpd-skills",
@@ -154,7 +286,15 @@
       "descricao": "Conformidade com a LGPD e as resoluções da ANPD.",
       "origem": "terceiros",
       "link": "https://github.com/goul4rt/lgpd-skills",
-      "selo": "listado"
+      "selo": "listado",
+      "areas": [
+        "Consultivo e contratos"
+      ],
+      "peca_ao_claude": "Revise esta política de privacidade contra a LGPD e as resoluções da ANPD.",
+      "etiquetas": [
+        "Grátis",
+        "Código aberto"
+      ]
     },
     {
       "nome": "prazo-sentinel",
@@ -164,7 +304,15 @@
       "descricao": "Cálculo e alerta de prazos processuais.",
       "origem": "terceiros",
       "link": "https://github.com/neimaciel/prazo-sentinel",
-      "selo": "listado"
+      "selo": "listado",
+      "areas": [
+        "Contencioso"
+      ],
+      "peca_ao_claude": "Fui intimado em 10/12 para contestar em 15 dias úteis. Qual é o último dia?",
+      "etiquetas": [
+        "Grátis",
+        "Código aberto"
+      ]
     },
     {
       "nome": "redator-adversarial",
@@ -174,7 +322,15 @@
       "descricao": "Redação de peças com simulação do juiz e da parte contrária.",
       "origem": "terceiros",
       "link": "https://github.com/neimaciel/redator-adversarial",
-      "selo": "listado"
+      "selo": "listado",
+      "areas": [
+        "Contencioso"
+      ],
+      "peca_ao_claude": "Leia esta apelação como o desembargador e aponte o argumento mais fraco.",
+      "etiquetas": [
+        "Grátis",
+        "Código aberto"
+      ]
     },
     {
       "nome": "lex-intelligentia-skills",
@@ -184,7 +340,15 @@
       "descricao": "17 skills para o direito brasileiro.",
       "origem": "terceiros",
       "link": "https://github.com/ma-serra/lex-intelligentia-skills",
-      "selo": "listado"
+      "selo": "listado",
+      "areas": [
+        "Qualquer área"
+      ],
+      "peca_ao_claude": "Use as skills jurídicas para revisar esta notificação.",
+      "etiquetas": [
+        "Grátis",
+        "Código aberto"
+      ]
     },
     {
       "nome": "labdados-skills",
@@ -194,7 +358,15 @@
       "descricao": "Skills para pesquisa empírica em direito.",
       "origem": "terceiros",
       "link": "https://github.com/lab-dados/labdados-skills",
-      "selo": "listado"
+      "selo": "listado",
+      "areas": [
+        "Contencioso"
+      ],
+      "peca_ao_claude": "Calcule a taxa de procedência nestas 200 decisões sobre atraso de voo.",
+      "etiquetas": [
+        "Grátis",
+        "Para quem programa"
+      ]
     },
     {
       "nome": "juscraper-mcp",
@@ -205,7 +377,15 @@
       "aviso": "Raspador: consulta sites de tribunais sem API oficial. Confira os termos de uso de cada tribunal e respeite limites de acesso.",
       "origem": "terceiros",
       "link": "https://github.com/lab-dados/juscraper-mcp",
-      "selo": "listado"
+      "selo": "listado",
+      "areas": [
+        "Contencioso"
+      ],
+      "peca_ao_claude": "Busque acórdãos do TJSP de 2026 sobre voo cancelado.",
+      "etiquetas": [
+        "Grátis",
+        "Código aberto"
+      ]
     },
     {
       "nome": "juscraper",
@@ -216,7 +396,15 @@
       "aviso": "Raspador: consulta sites de tribunais sem API oficial. Confira os termos de uso de cada tribunal e respeite limites de acesso.",
       "origem": "terceiros",
       "link": "https://github.com/jtrecenti/juscraper",
-      "selo": "listado"
+      "selo": "listado",
+      "areas": [
+        "Contencioso"
+      ],
+      "peca_ao_claude": "Monte uma planilha com as decisões do TJSP sobre este tema.",
+      "etiquetas": [
+        "Grátis",
+        "Para quem programa"
+      ]
     },
     {
       "nome": "BrasilAPI",
@@ -226,7 +414,15 @@
       "descricao": "CEP, CNPJ, feriados, bancos e outros dados públicos.",
       "origem": "terceiros",
       "link": "https://github.com/BrasilAPI/BrasilAPI",
-      "selo": "listado"
+      "selo": "listado",
+      "areas": [
+        "Qualquer área"
+      ],
+      "peca_ao_claude": "Quais são os feriados nacionais de 2027?",
+      "etiquetas": [
+        "Grátis",
+        "Para quem programa"
+      ]
     },
     {
       "nome": "mcp-brasil",
@@ -234,10 +430,18 @@
       "tipo": "conector MCP",
       "categoria": "Dados públicos",
       "descricao": "Cerca de 70 APIs públicas brasileiras.",
-      "aviso": "Tem módulo DataJud. Usa a API Pública do DataJud. Pelos termos de uso do CNJ (itens 3.3 e 3.8) e pela Portaria CNJ 160/2020, art. 4º, §§ 2º e 3º, os dados são só para fins não comerciais e é vedada a exploração comercial. Cada fonte tem licença própria (veja SOURCES.md do projeto).",
+      "aviso": "Tem um módulo com dados públicos dos tribunais que só podem ser usados para fins não comerciais (termos de uso do CNJ e Portaria CNJ 160/2020). Cada fonte tem licença própria (veja SOURCES.md do projeto).",
       "origem": "terceiros",
       "link": "https://github.com/Mcp-Brasil/mcp-brasil",
-      "selo": "listado"
+      "selo": "listado",
+      "areas": [
+        "Qualquer área"
+      ],
+      "peca_ao_claude": "Traga a população e o PIB deste município pelo IBGE.",
+      "etiquetas": [
+        "Grátis",
+        "Código aberto"
+      ]
     },
     {
       "nome": "mcp-fiscal-brasil",
@@ -248,7 +452,15 @@
       "origem": "terceiros",
       "link": "https://github.com/DeHor-Labs/mcp-fiscal-brasil",
       "selo": "listado",
-      "aviso": "Tem provedor pago opcional (cpfcnpj.com.br), desligado por padrão. Sem a chave, usa só fontes grátis."
+      "aviso": "Tem provedor pago opcional (cpfcnpj.com.br), desligado por padrão. Sem a chave, usa só fontes grátis.",
+      "areas": [
+        "Societário"
+      ],
+      "peca_ao_claude": "Consulte esta nota fiscal e confira o CNPJ do emitente.",
+      "etiquetas": [
+        "Grátis",
+        "Código aberto"
+      ]
     },
     {
       "nome": "mcp-juridico-brasil",
@@ -256,10 +468,18 @@
       "tipo": "conector MCP",
       "categoria": "Geral",
       "descricao": "Plataforma jurídica modular.",
-      "aviso": "As consultas de processo dependem do DataJud. Usa a API Pública do DataJud. Pelos termos de uso do CNJ (itens 3.3 e 3.8) e pela Portaria CNJ 160/2020, art. 4º, §§ 2º e 3º, os dados são só para fins não comerciais e é vedada a exploração comercial.",
+      "aviso": "Tem um módulo com dados públicos dos tribunais que só podem ser usados para fins não comerciais (termos de uso do CNJ e Portaria CNJ 160/2020).",
       "origem": "terceiros",
       "link": "https://github.com/DeHor-Labs/mcp-juridico-brasil",
-      "selo": "listado"
+      "selo": "listado",
+      "areas": [
+        "Qualquer área"
+      ],
+      "peca_ao_claude": "Pesquise a legislação e monte um resumo sobre este tema.",
+      "etiquetas": [
+        "Grátis",
+        "Código aberto"
+      ]
     },
     {
       "nome": "querido-diario-mcp-server",
@@ -269,7 +489,15 @@
       "descricao": "Diários oficiais municipais do Querido Diário.",
       "origem": "terceiros",
       "link": "https://github.com/lucaspmgomess/querido-diario-mcp-server",
-      "selo": "listado"
+      "selo": "listado",
+      "areas": [
+        "Qualquer área"
+      ],
+      "peca_ao_claude": "Procure no diário oficial de Campinas menções a esta empresa em 2026.",
+      "etiquetas": [
+        "Grátis",
+        "Código aberto"
+      ]
     },
     {
       "nome": "claude-for-legal",
@@ -279,7 +507,15 @@
       "descricao": "Plugins jurídicos da Anthropic, em inglês e com foco nos EUA.",
       "origem": "terceiros",
       "link": "https://github.com/anthropics/claude-for-legal",
-      "selo": "listado"
+      "selo": "listado",
+      "areas": [
+        "Qualquer área"
+      ],
+      "peca_ao_claude": "Review this contract under US law.",
+      "etiquetas": [
+        "Grátis",
+        "Em inglês"
+      ]
     },
     {
       "nome": "knowledge-work-plugins",
@@ -289,7 +525,15 @@
       "descricao": "Plugins de trabalho, inclusive o jurídico, da Anthropic.",
       "origem": "terceiros",
       "link": "https://github.com/anthropics/knowledge-work-plugins",
-      "selo": "listado"
+      "selo": "listado",
+      "areas": [
+        "Qualquer área"
+      ],
+      "peca_ao_claude": "Faça a triagem deste NDA.",
+      "etiquetas": [
+        "Grátis",
+        "Oficial"
+      ]
     },
     {
       "nome": "mcp-dadosbr",
@@ -297,10 +541,18 @@
       "tipo": "conector MCP",
       "categoria": "Dados públicos",
       "descricao": "29 ferramentas de dados públicos brasileiros.",
-      "aviso": "Licença AGPL-3.0: quem modificar o código e oferecer como serviço pela rede precisa abrir o código modificado. Tem módulo DataJud. Usa a API Pública do DataJud. Pelos termos de uso do CNJ (itens 3.3 e 3.8) e pela Portaria CNJ 160/2020, art. 4º, §§ 2º e 3º, os dados são só para fins não comerciais e é vedada a exploração comercial. Tem consultas de pessoas por nome (mandados e procurados): use só com base legal na LGPD.",
+      "aviso": "Licença AGPL-3.0: quem modificar o código e oferecer como serviço pela rede precisa abrir o código modificado. Tem um módulo com dados públicos dos tribunais que só podem ser usados para fins não comerciais (termos de uso do CNJ e Portaria CNJ 160/2020). Tem consultas de pessoas por nome (mandados e procurados): use só com base legal na LGPD.",
       "origem": "terceiros",
       "link": "https://github.com/cristianoaredes/mcp-dadosbr",
-      "selo": "listado"
+      "selo": "listado",
+      "areas": [
+        "Qualquer área"
+      ],
+      "peca_ao_claude": "Consulte a situação deste CNPJ e o endereço pelo CEP.",
+      "etiquetas": [
+        "Grátis",
+        "Código aberto"
+      ]
     },
     {
       "nome": "validate-cnj",
@@ -310,7 +562,15 @@
       "descricao": "Validador de números de processo CNJ.",
       "origem": "terceiros",
       "link": "https://github.com/bipbop/validate-cnj",
-      "selo": "listado"
+      "selo": "listado",
+      "areas": [
+        "Contencioso"
+      ],
+      "peca_ao_claude": "Confira se os números de processo desta planilha são válidos.",
+      "etiquetas": [
+        "Grátis",
+        "Para quem programa"
+      ]
     },
     {
       "nome": "advogado-br",
@@ -320,7 +580,15 @@
       "descricao": "Agente de direito brasileiro para o Claude.",
       "origem": "terceiros",
       "link": "https://github.com/eduardommss/advogado-br",
-      "selo": "listado"
+      "selo": "listado",
+      "areas": [
+        "Qualquer área"
+      ],
+      "peca_ao_claude": "Redija uma notificação extrajudicial de cobrança.",
+      "etiquetas": [
+        "Grátis",
+        "Código aberto"
+      ]
     },
     {
       "nome": "claude-skill-advogado-br",
@@ -330,7 +598,15 @@
       "descricao": "Skill para a advocacia brasileira.",
       "origem": "terceiros",
       "link": "https://github.com/npub1337/claude-skill-advogado-br",
-      "selo": "listado"
+      "selo": "listado",
+      "areas": [
+        "Qualquer área"
+      ],
+      "peca_ao_claude": "Revise este parecer com foco na lei brasileira.",
+      "etiquetas": [
+        "Grátis",
+        "Código aberto"
+      ]
     },
     {
       "nome": "radar-cnpj-mcp",
@@ -341,7 +617,15 @@
       "origem": "terceiros",
       "link": "https://github.com/wendersoon/radar-cnpj-mcp",
       "selo": "listado",
-      "aviso": "Usa a base aberta de CNPJ da Receita, que inclui sócios e contatos. Para prospecção, respeite a LGPD."
+      "aviso": "Usa a base aberta de CNPJ da Receita, que inclui sócios e contatos. Para prospecção, respeite a LGPD.",
+      "areas": [
+        "Societário"
+      ],
+      "peca_ao_claude": "Liste as empresas de logística ativas em Campinas.",
+      "etiquetas": [
+        "Grátis",
+        "Código aberto"
+      ]
     },
     {
       "nome": "juridico-open",
@@ -351,18 +635,34 @@
       "descricao": "Legislação brasileira versionada e skills abertas.",
       "origem": "terceiros",
       "link": "https://github.com/criptogus/juridico-open",
-      "selo": "listado"
+      "selo": "listado",
+      "areas": [
+        "Qualquer área"
+      ],
+      "peca_ao_claude": "Mostre a redação deste artigo na data em que o contrato foi assinado.",
+      "etiquetas": [
+        "Grátis",
+        "Código aberto"
+      ]
     },
     {
-      "nome": "skills-datajud-djen",
+      "nome": "DJEN",
       "licenca": "MIT",
       "tipo": "skills",
       "categoria": "Contencioso",
-      "descricao": "Skills sobre as APIs públicas do CNJ.",
-      "aviso": "Uma das skills depende do DataJud. Usa a API Pública do DataJud. Pelos termos de uso do CNJ (itens 3.3 e 3.8) e pela Portaria CNJ 160/2020, art. 4º, §§ 2º e 3º, os dados são só para fins não comerciais e é vedada a exploração comercial.",
+      "descricao": "Skills de código aberto sobre as APIs públicas do CNJ, entre elas a do DJEN, onde saem as intimações.",
+      "aviso": "Tem um módulo com dados públicos dos tribunais que só podem ser usados para fins não comerciais (termos de uso do CNJ e Portaria CNJ 160/2020).",
       "origem": "terceiros",
       "link": "https://github.com/rvsanches/skills-datajud-djen",
-      "selo": "listado"
+      "selo": "listado",
+      "areas": [
+        "Contencioso"
+      ],
+      "peca_ao_claude": "Veja no DJEN as últimas intimações publicadas neste processo.",
+      "etiquetas": [
+        "Grátis",
+        "Código aberto"
+      ]
     },
     {
       "nome": "eyecite",
@@ -372,7 +672,220 @@
       "descricao": "Extrator de citações jurídicas dos EUA.",
       "origem": "terceiros",
       "link": "https://github.com/freelawproject/eyecite",
-      "selo": "listado"
+      "selo": "listado",
+      "areas": [
+        "Qualquer área"
+      ],
+      "peca_ao_claude": "Extraia as citações de jurisprudência americana deste texto.",
+      "etiquetas": [
+        "Grátis",
+        "Em inglês"
+      ]
+    },
+    {
+      "nome": "timesheet",
+      "origem": "TOTEM",
+      "tipo": "plugin",
+      "categoria": "Gestão do escritório",
+      "licenca": "Apache-2.0",
+      "caminho": "plugins/timesheet",
+      "descricao": "Monta o timesheet a partir da agenda e dos e-mails: horas por cliente e por caso, numa planilha CSV para importar no Legal One, Astrea, ADVBOX ou outro sistema. Não inventa horas e marca como \"a confirmar\" o que estiver em dúvida.",
+      "selo": "testado",
+      "areas": [
+        "Gestão do escritório"
+      ],
+      "peca_ao_claude": "Monte meu timesheet de hoje a partir da agenda e dos e-mails.",
+      "etiquetas": [
+        "Grátis",
+        "Testado por nós"
+      ]
+    },
+    {
+      "nome": "toggl-mcp",
+      "origem": "terceiros",
+      "tipo": "conector MCP",
+      "categoria": "Gestão do escritório",
+      "licenca": "serviço da Toggl (conector oficial)",
+      "link": "https://toggl.com/ai/mcp",
+      "descricao": "Conector oficial da Toggl para iniciar, parar e lançar horas. Grátis no plano free da Toggl.",
+      "selo": "listado",
+      "areas": [
+        "Gestão do escritório"
+      ],
+      "peca_ao_claude": "Lance 1h30 de reunião no cliente Alfa no Toggl.",
+      "etiquetas": [
+        "Grátis no plano free",
+        "Oficial"
+      ]
+    },
+    {
+      "nome": "kimai-mcp",
+      "origem": "terceiros",
+      "tipo": "conector MCP",
+      "categoria": "Gestão do escritório",
+      "licenca": "MIT",
+      "link": "https://github.com/glazperle/kimai_mcp",
+      "descricao": "Conector para o Kimai, sistema de controle de horas de código aberto que roda no servidor do escritório.",
+      "selo": "listado",
+      "areas": [
+        "Gestão do escritório"
+      ],
+      "peca_ao_claude": "Mostre as horas lançadas no Kimai esta semana por cliente.",
+      "etiquetas": [
+        "Grátis",
+        "Código aberto"
+      ]
+    },
+    {
+      "nome": "texto-sem-cara-de-ia",
+      "origem": "TOTEM",
+      "tipo": "plugin",
+      "categoria": "Qualquer área",
+      "licenca": "Apache-2.0",
+      "caminho": "plugins/texto-sem-cara-de-ia",
+      "descricao": "Reescreve peça, parecer, contrato, e-mail ou post sem rodeio, rebuscamento ou frase inflada, e não mexe em número, artigo, valor, data nem citação.",
+      "selo": "testado",
+      "areas": [
+        "Qualquer área"
+      ],
+      "peca_ao_claude": "Tire a cara de IA desta contestação sem mexer em números, artigos e datas.",
+      "etiquetas": [
+        "Grátis",
+        "Testado por nós"
+      ]
+    },
+    {
+      "nome": "CRM de leads",
+      "origem": "TOTEM",
+      "tipo": "ferramenta",
+      "categoria": "Gestão do escritório",
+      "grupo": "Monte a sua ferramenta",
+      "licenca": "Apache-2.0",
+      "caminho": "ferramentas/README.md",
+      "descricao": "Acompanhe cada contato até virar contrato, com aviso de quem está parado e botão do WhatsApp.",
+      "selo": "testado",
+      "areas": [
+        "Gestão do escritório"
+      ],
+      "peca_ao_claude": "Crie um arquivo HTML único, em português, para eu baixar e abrir no navegador do meu computador, sem login. Guarde os dados no próprio navegador e inclua botões para exportar e importar um backup em JSON. Quero um CRM de leads do meu escritório. Cada lead tem nome, telefone, área do caso, origem e data do último contato. Mostre um funil em colunas (Primeiro contato, Consulta marcada, Proposta enviada, Contrato fechado e Perdido) e deixe mover o lead entre elas por um seletor de etapa em cada lead, que funcione também no celular (arrastar pode ser um extra). Guarde a data em que o lead entrou na etapa atual e destaque o lead que está há mais de 7 dias na mesma etapa. Ponha em cada lead um botão que abre o WhatsApp no endereço wa.me, com o número só em dígitos e com 55 na frente quando faltar.",
+      "etiquetas": [
+        "Grátis",
+        "Testado por nós"
+      ]
+    },
+    {
+      "nome": "Painel de prazos",
+      "origem": "TOTEM",
+      "tipo": "ferramenta",
+      "categoria": "Gestão do escritório",
+      "grupo": "Monte a sua ferramenta",
+      "licenca": "Apache-2.0",
+      "caminho": "ferramentas/README.md",
+      "descricao": "Conta os dias úteis com feriados e recesso e separa o que venceu, o que vence hoje e o que vence na semana.",
+      "selo": "testado",
+      "areas": [
+        "Gestão do escritório"
+      ],
+      "peca_ao_claude": "Crie um arquivo HTML único, em português, para eu baixar e abrir no navegador do meu computador, sem login. Guarde os dados no próprio navegador e inclua botões para exportar e importar um backup em JSON. Quero um painel de prazos processuais. Para cada prazo, cadastro o número do processo, o cliente, a providência, a data da intimação e a quantidade de dias. Conte em dias úteis: exclua o dia da intimação, comece no primeiro dia útil seguinte e pule sábados, domingos, os feriados nacionais (1/1, 21/4, 1/5, 7/9, 12/10, 2/11, 15/11, 20/11, 25/12 e a Sexta-feira Santa, calculada para qualquer ano) e o recesso de 20 de dezembro a 20 de janeiro. Deixe eu cadastrar feriados locais e dias de suspensão, como o Carnaval. Separe em Vencidos, Vencem hoje e Próximos 7 dias, e mostre um calendário do mês com os vencimentos. Avise na tela que a contagem é uma ajuda e que o prazo oficial é o do tribunal.",
+      "etiquetas": [
+        "Grátis",
+        "Testado por nós"
+      ]
+    },
+    {
+      "nome": "Contrato de honorários e procuração",
+      "origem": "TOTEM",
+      "tipo": "ferramenta",
+      "categoria": "Gestão do escritório",
+      "grupo": "Monte a sua ferramenta",
+      "licenca": "Apache-2.0",
+      "caminho": "ferramentas/README.md",
+      "descricao": "Preencha um formulário e saem o contrato e a procuração prontos para revisar e assinar.",
+      "selo": "testado",
+      "areas": [
+        "Gestão do escritório"
+      ],
+      "peca_ao_claude": "Crie um arquivo HTML único, em português, para eu baixar e abrir no navegador do meu computador, sem login. Guarde os dados no próprio navegador e inclua botões para exportar e importar um backup em JSON. Quero um gerador de contrato de honorários advocatícios e de procuração ad judicia. Um formulário pede os dados do cliente e do advogado (nome, CPF ou CNPJ, endereço e OAB; se o cliente for empresa, também nome e CPF de quem assina por ela; se o advogado for de sociedade, nome e registro dela), o objeto do serviço, a comarca do foro e a forma dos honorários (valor fixo, parcelas, percentual de êxito ou fixo mais êxito; no êxito, peça a base de cálculo e quando ele é devido). Na procuração, deixe eu marcar quais poderes especiais incluir, todos desmarcados no início. Escreva valores e percentuais também por extenso. Gere os dois documentos prontos para imprimir ou salvar em PDF, com espaço para assinatura. No topo da tela, avise que é um modelo e que o advogado revisa antes de usar.",
+      "etiquetas": [
+        "Grátis",
+        "Testado por nós"
+      ]
+    },
+    {
+      "nome": "Controle de honorários",
+      "origem": "TOTEM",
+      "tipo": "ferramenta",
+      "categoria": "Gestão do escritório",
+      "grupo": "Monte a sua ferramenta",
+      "licenca": "Apache-2.0",
+      "caminho": "ferramentas/README.md",
+      "descricao": "Parcelas, êxito e despesas de cada cliente, com o atraso em destaque e a cobrança pronta no WhatsApp.",
+      "selo": "testado",
+      "areas": [
+        "Gestão do escritório"
+      ],
+      "peca_ao_claude": "Crie um arquivo HTML único, em português, para eu baixar e abrir no navegador do meu computador, sem login. Guarde os dados no próprio navegador e inclua botões para exportar e importar um backup em JSON. Quero controlar os honorários de cada cliente. Para cada contrato, registro o valor, as parcelas com vencimento, o percentual de êxito e as despesas adiantadas. Marque as parcelas pagas, destaque as atrasadas e mostre o total a receber no mês. Em cada parcela atrasada, ponha um botão que abre o WhatsApp do cliente com uma mensagem educada de cobrança, já com o valor e o vencimento. No total do mês, conte só as parcelas em aberto que vencem no mês e mostre o atraso à parte. No link do WhatsApp, use o número só com dígitos e com 55 na frente.",
+      "etiquetas": [
+        "Grátis",
+        "Testado por nós"
+      ]
+    },
+    {
+      "nome": "Ata da primeira consulta",
+      "origem": "TOTEM",
+      "tipo": "ferramenta",
+      "categoria": "Gestão do escritório",
+      "grupo": "Monte a sua ferramenta",
+      "licenca": "Apache-2.0",
+      "caminho": "ferramentas/README.md",
+      "descricao": "Roteiro de perguntas por tipo de caso e ata pronta para imprimir. Transcrição só com o consentimento do cliente.",
+      "selo": "testado",
+      "areas": [
+        "Gestão do escritório"
+      ],
+      "peca_ao_claude": "Crie um arquivo HTML único, em português, para eu baixar e abrir no navegador do meu computador, sem login. Guarde os dados no próprio navegador e inclua botões para exportar e importar um backup em JSON. Quero um roteiro para a primeira consulta. Escolho o tipo de caso (trabalhista, família, consumidor, cível ou empresarial) e aparecem as perguntas certas, com campo para a resposta. Se eu quiser transcrever a conversa pelo microfone, mostre antes um termo de consentimento que o cliente precisa aceitar, avise que o reconhecimento de voz do navegador pode enviar o áudio ao provedor do navegador, e não guarde o áudio, só o texto. No fim, gere a ata com os fatos, os documentos solicitados e os próximos passos, pronta para imprimir. Na ata, deixe claro que os fatos são o relato do cliente e que a transcrição automática pode ter erros e deve ser revisada, e registre a data e a hora do consentimento. Avise na tela que os dados do cliente ficam neste navegador, sem senha, e que não se deve usar em computador compartilhado.",
+      "etiquetas": [
+        "Grátis",
+        "Testado por nós"
+      ]
+    },
+    {
+      "nome": "Calculadora de atualização",
+      "origem": "TOTEM",
+      "tipo": "ferramenta",
+      "categoria": "Gestão do escritório",
+      "grupo": "Monte a sua ferramenta",
+      "licenca": "Apache-2.0",
+      "caminho": "ferramentas/README.md",
+      "descricao": "Correção, juros e a multa e os honorários do art. 523 do CPC, com a memória mês a mês. O resultado é uma estimativa.",
+      "selo": "testado",
+      "areas": [
+        "Gestão do escritório"
+      ],
+      "peca_ao_claude": "Crie um arquivo HTML único, em português, para eu baixar e abrir no navegador do meu computador, sem login. Guarde os dados no próprio navegador e inclua botões para exportar e importar um backup em JSON. Quero uma calculadora de atualização para cumprimento de sentença. Informo o valor principal, a data de início da correção, a data de início dos juros e a data final. Deixe eu colar a tabela do índice de correção e a taxa de juros de cada mês, porque uso a tabela oficial do tribunal. Aceite a colagem direto da planilha ou do site do tribunal: mês como 01/2026, jan/2026 ou janeiro/2026, separado por ponto e vírgula, tabulação ou espaço, com ou sem %, ignorando linhas de cabeçalho. Deixe eu escolher se a tabela do índice é a variação mensal em % ou o fator acumulado (como a tabela prática do TJSP); no fator acumulado, corrija pelo fator do mês final dividido pelo fator do mês de início. Conte meses cheios, sem pro rata; na variação mensal, aplique cada mês do mês de início ao mês final, inclusive, e diga essa regra na tela. Quando a taxa de juros do mês for negativa, considere zero. Calcule mês a mês, com juros simples (soma das taxas mensais) sobre o valor corrigido, e mostre a memória de cálculo em tabela. Se eu marcar, some a multa de 10% e os honorários de 10% do art. 523, § 1º, do CPC sobre o valor atualizado. Mostre na tela que o resultado é uma estimativa a conferir com a tabela do tribunal, e deixe exportar a memória em CSV que abra no Excel em português.",
+      "etiquetas": [
+        "Grátis",
+        "Testado por nós"
+      ]
+    },
+    {
+      "nome": "Organizador da pasta do cliente",
+      "origem": "TOTEM",
+      "tipo": "ferramenta",
+      "categoria": "Gestão do escritório",
+      "grupo": "Monte a sua ferramenta",
+      "licenca": "Apache-2.0",
+      "caminho": "ferramentas/README.md",
+      "descricao": "Lista de documentos por tipo de caso, nome padrão para cada arquivo e mensagem que pede só o que falta.",
+      "selo": "testado",
+      "areas": [
+        "Gestão do escritório"
+      ],
+      "peca_ao_claude": "Crie um arquivo HTML único, em português, para eu baixar e abrir no navegador do meu computador, sem login. Guarde os dados no próprio navegador e inclua botões para exportar e importar um backup em JSON. Quero organizar os documentos de cada cliente. Cadastro o nome e o WhatsApp do cliente, escolho o tipo de caso (trabalhista, previdenciário, família, consumidor ou inventário) e aparece a lista de documentos necessários, para eu marcar o que já recebi e incluir ou tirar itens. Não inclua senhas na lista. Sugira o nome de cada arquivo no formato AAAA-MM-DD_Cliente_Documento, com a data em que recebi o documento, sem acentos nem espaços. Gere uma mensagem educada para o WhatsApp do cliente pedindo só o que ainda falta, com um botão que abre a conversa com o número dele.",
+      "etiquetas": [
+        "Grátis",
+        "Testado por nós"
+      ]
     }
   ],
   "excluidos": [
@@ -382,7 +895,7 @@
     },
     {
       "tipo": "conectores que dependem de API paga pela TOTEM ou de base cujos termos proíbem uso comercial",
-      "motivo": "a loja é grátis e precisa respeitar os termos das fontes. Serviço pago de parceiro entra só em \"parceiros_pagos\", com conta e cobrança do próprio parceiro. Itens com módulo DataJud opcional ficam listados com aviso"
+      "motivo": "a loja é grátis e precisa respeitar os termos das fontes. Serviço pago de parceiro entra só em \"parceiros_pagos\", com conta e cobrança do próprio parceiro. Itens com módulo opcional de dados públicos dos tribunais de uso só não comercial ficam listados com aviso"
     }
   ],
   "produtos_totem": [
@@ -392,27 +905,85 @@
       "preco": "pago",
       "acesso": "direto",
       "link": "https://totemlaw.ai/radar",
-      "descricao": "Due diligence de CNPJ e CPF: sócios, processos judiciais, protestos, dívida ativa e mídia negativa."
+      "descricao": "Due diligence de CNPJ e CPF: sócios, processos judiciais, protestos, dívida ativa e mídia negativa. Mais de 1.000 due diligences já feitas.",
+      "areas": [
+        "Societário",
+        "Consultivo e contratos"
+      ],
+      "peca_ao_claude": "Faça a due diligence do CNPJ da empresa que meu cliente vai comprar.",
+      "etiquetas": [
+        "Pago",
+        "Acesso direto"
+      ]
     },
     {
       "nome": "TOTEM Arena",
       "status": "beta_por_convite",
       "preco": "pago",
       "acesso": "solicitar_convite",
-      "link": "https://totemlaw.ai/vademecum",
+      "link": "https://totemlaw.ai/vademecum?utm_source=plugin&utm_campaign=lancamento",
       "convite": "Solicitar convite na página ou pelo e-mail atendimento@totemlaw.ai",
-      "descricao": "Simulação de audiência e sentença, com perfil do juiz e precedentes. Beta fechado."
+      "descricao": "Simulação de audiência e sentença, com perfil do juiz e precedentes. Beta fechado.",
+      "areas": [
+        "Contencioso"
+      ],
+      "peca_ao_claude": "Simule a sentença deste caso com o perfil do juiz da vara.",
+      "etiquetas": [
+        "Pago",
+        "Por convite"
+      ]
     }
   ],
-  "parceiros_pagos": [
+  "parceiros_pagos": [],
+  "areas": [
     {
-      "nome": "Jurisprudência Fundamenta IA",
-      "status": "a_confirmar_com_parceiro",
-      "preco": "pago, cobrado pela Fundamenta na conta de quem usa",
-      "acesso": "conta_propria",
-      "link": "{{LINK_FUNDAMENTA}}",
-      "descricao": "Busca de jurisprudência dos tribunais, inclusive os que ficam fora da base grátis da TOTEM. Quem quiser cria a própria conta na Fundamenta IA e paga direto a ela.",
-      "aviso": "Serviço pago de terceiro. A TOTEM não cobra por ele e não guarda a sua chave."
+      "area": "Contencioso",
+      "workflows": 51,
+      "minutas": 3
+    },
+    {
+      "area": "Consultivo e contratos",
+      "workflows": 48,
+      "minutas": 48
+    },
+    {
+      "area": "Societário",
+      "workflows": 26,
+      "minutas": 50
+    },
+    {
+      "area": "Imobiliário",
+      "workflows": 17,
+      "minutas": 13
+    },
+    {
+      "area": "Gestão do escritório",
+      "workflows": 2,
+      "minutas": 0
+    },
+    {
+      "area": "Qualquer área"
     }
-  ]
+  ],
+  "etiquetas": {
+    "Preço": [
+      "Grátis",
+      "Pago",
+      "Pago na conta do parceiro"
+    ],
+    "Quem garante": [
+      "Testado por nós",
+      "Código aberto",
+      "Oficial"
+    ],
+    "Acesso": [
+      "Por convite",
+      "Acesso direto"
+    ],
+    "Aviso": [
+      "Para quem programa",
+      "Em inglês",
+      "Só no Claude Desktop"
+    ]
+  }
 }

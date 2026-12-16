@@ -1,0 +1,17 @@
+{
+  "name": "texto-sem-cara-de-ia",
+  "version": "0.1.0",
+  "description": "Revisa peça, parecer, contrato, e-mail ou post jurídico e tira a cara de texto de IA: afirmação primeiro, sem rodeio, sem rebuscamento e sem frase inflada. Números, artigos, valores, datas, nomes, citações e a estrutura da peça ficam intactos.",
+  "author": {
+    "name": "TOTEM",
+    "url": "https://totemlaw.ai"
+  },
+  "homepage": "https://totemlaw.ai/vademecum?utm_source=plugin&utm_campaign=lancamento",
+  "license": "Apache-2.0",
+  "keywords": [
+    "redação jurídica",
+    "linguagem simples",
+    "revisão de texto",
+    "texto de IA"
+  ]
+}

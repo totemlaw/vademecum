@@ -1,0 +1,17 @@
+{
+  "name": "timesheet",
+  "version": "0.1.0",
+  "description": "Monta o timesheet do dia ou da semana a partir da agenda e dos e-mails do advogado: horas por cliente e por caso, numa planilha CSV para importar no sistema do escritório. Não inventa horas e marca como \"a confirmar\" o que estiver em dúvida.",
+  "author": {
+    "name": "TOTEM",
+    "url": "https://totemlaw.ai"
+  },
+  "homepage": "https://totemlaw.ai/vademecum?utm_source=plugin&utm_campaign=lancamento",
+  "license": "Apache-2.0",
+  "keywords": [
+    "timesheet",
+    "horas",
+    "faturamento",
+    "gestão do escritório"
+  ]
+}
