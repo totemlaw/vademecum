@@ -34,4 +34,4 @@ A lista é do escritório. Não copie o conteúdo dela na conversa, não envie p
 
 - É uma checagem contra o cadastro do escritório, não um parecer. A decisão final é do advogado.
 - Semelhança de nome a partir de 85%. Nome muito diferente, apelido ou empresa com outro nome no grupo passam despercebidos sem o Radar.
-- A regra é a conflito-v1, a mesma do atendimento do BLA, com 16 casos de referência nos testes.
+- A regra é a conflito-v1, com 16 casos de referência nos testes.

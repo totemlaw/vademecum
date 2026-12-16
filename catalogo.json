@@ -220,7 +220,8 @@
       "etiquetas": [
         "Grátis",
         "Código aberto"
-      ]
+      ],
+      "conferencia": "Repositório e licença conferidos por nós. Funcionamento não homologado por nós."
     },
     {
       "nome": "br-eli-mcp",
@@ -239,7 +240,8 @@
       "etiquetas": [
         "Grátis",
         "Código aberto"
-      ]
+      ],
+      "conferencia": "Repositório e licença conferidos por nós. Funcionamento não homologado por nós."
     },
     {
       "nome": "bnp-api",
@@ -257,18 +259,18 @@
       "etiquetas": [
         "Grátis",
         "Código aberto"
-      ]
+      ],
+      "conferencia": "Repositório e licença conferidos por nós. Funcionamento não homologado por nós."
     },
     {
       "nome": "dados-publicos-mcp",
-      "licenca": "MIT ou AGPL-3.0 (conflito no repositório)",
+      "licenca": "MIT",
       "tipo": "conector MCP",
       "categoria": "Dados públicos",
-      "descricao": "Legislação, compras públicas, sanções e CNPJ, local.",
+      "descricao": "Baixa legislação, compras públicas, sanções e CNPJ de fontes públicas e consulta tudo numa base no computador.",
       "origem": "terceiros",
       "link": "https://github.com/Licitei/dados-publicos-mcp",
       "selo": "listado",
-      "aviso": "O README fala em AGPL-3.0-only e o arquivo LICENSE em MIT. Até o autor esclarecer, trate como AGPL-3.0: quem modificar e oferecer como serviço pela rede precisa abrir o código modificado.",
       "areas": [
         "Consultivo e contratos"
       ],
@@ -276,7 +278,8 @@
       "etiquetas": [
         "Grátis",
         "Código aberto"
-      ]
+      ],
+      "conferencia": "Repositório e licença conferidos por nós. Funcionamento não homologado por nós."
     },
     {
       "nome": "lgpd-skills",
@@ -294,7 +297,8 @@
       "etiquetas": [
         "Grátis",
         "Código aberto"
-      ]
+      ],
+      "conferencia": "Repositório e licença conferidos por nós. Funcionamento não homologado por nós."
     },
     {
       "nome": "prazo-sentinel",
@@ -312,7 +316,8 @@
       "etiquetas": [
         "Grátis",
         "Código aberto"
-      ]
+      ],
+      "conferencia": "Repositório e licença conferidos por nós. Funcionamento não homologado por nós."
     },
     {
       "nome": "redator-adversarial",
@@ -330,7 +335,8 @@
       "etiquetas": [
         "Grátis",
         "Código aberto"
-      ]
+      ],
+      "conferencia": "Repositório e licença conferidos por nós. Funcionamento não homologado por nós."
     },
     {
       "nome": "lex-intelligentia-skills",
@@ -348,7 +354,8 @@
       "etiquetas": [
         "Grátis",
         "Código aberto"
-      ]
+      ],
+      "conferencia": "Repositório e licença conferidos por nós. Funcionamento não homologado por nós."
     },
     {
       "nome": "labdados-skills",
@@ -366,7 +373,8 @@
       "etiquetas": [
         "Grátis",
         "Para quem programa"
-      ]
+      ],
+      "conferencia": "Repositório e licença conferidos por nós. Funcionamento não homologado por nós."
     },
     {
       "nome": "juscraper-mcp",
@@ -385,7 +393,8 @@
       "etiquetas": [
         "Grátis",
         "Código aberto"
-      ]
+      ],
+      "conferencia": "Repositório e licença conferidos por nós. Funcionamento não homologado por nós."
     },
     {
       "nome": "juscraper",
@@ -404,7 +413,8 @@
       "etiquetas": [
         "Grátis",
         "Para quem programa"
-      ]
+      ],
+      "conferencia": "Repositório e licença conferidos por nós. Funcionamento não homologado por nós."
     },
     {
       "nome": "BrasilAPI",
@@ -422,7 +432,8 @@
       "etiquetas": [
         "Grátis",
         "Para quem programa"
-      ]
+      ],
+      "conferencia": "Repositório e licença conferidos por nós. Funcionamento não homologado por nós."
     },
     {
       "nome": "mcp-brasil",
@@ -441,7 +452,8 @@
       "etiquetas": [
         "Grátis",
         "Código aberto"
-      ]
+      ],
+      "conferencia": "Repositório e licença conferidos por nós. Funcionamento não homologado por nós."
     },
     {
       "nome": "mcp-fiscal-brasil",
@@ -460,7 +472,8 @@
       "etiquetas": [
         "Grátis",
         "Código aberto"
-      ]
+      ],
+      "conferencia": "Repositório e licença conferidos por nós. Funcionamento não homologado por nós."
     },
     {
       "nome": "mcp-juridico-brasil",
@@ -479,7 +492,8 @@
       "etiquetas": [
         "Grátis",
         "Código aberto"
-      ]
+      ],
+      "conferencia": "Repositório e licença conferidos por nós. Funcionamento não homologado por nós."
     },
     {
       "nome": "querido-diario-mcp-server",
@@ -497,7 +511,8 @@
       "etiquetas": [
         "Grátis",
         "Código aberto"
-      ]
+      ],
+      "conferencia": "Repositório e licença conferidos por nós. Funcionamento não homologado por nós."
     },
     {
       "nome": "claude-for-legal",
@@ -515,7 +530,8 @@
       "etiquetas": [
         "Grátis",
         "Em inglês"
-      ]
+      ],
+      "conferencia": "Repositório e licença conferidos por nós. Funcionamento não homologado por nós."
     },
     {
       "nome": "knowledge-work-plugins",
@@ -533,7 +549,8 @@
       "etiquetas": [
         "Grátis",
         "Oficial"
-      ]
+      ],
+      "conferencia": "Repositório e licença conferidos por nós. Funcionamento não homologado por nós."
     },
     {
       "nome": "mcp-dadosbr",
@@ -552,7 +569,8 @@
       "etiquetas": [
         "Grátis",
         "Código aberto"
-      ]
+      ],
+      "conferencia": "Repositório e licença conferidos por nós. Funcionamento não homologado por nós."
     },
     {
       "nome": "validate-cnj",
@@ -570,7 +588,8 @@
       "etiquetas": [
         "Grátis",
         "Para quem programa"
-      ]
+      ],
+      "conferencia": "Repositório e licença conferidos por nós. Funcionamento não homologado por nós."
     },
     {
       "nome": "advogado-br",
@@ -588,7 +607,8 @@
       "etiquetas": [
         "Grátis",
         "Código aberto"
-      ]
+      ],
+      "conferencia": "Repositório e licença conferidos por nós. Funcionamento não homologado por nós."
     },
     {
       "nome": "claude-skill-advogado-br",
@@ -606,7 +626,8 @@
       "etiquetas": [
         "Grátis",
         "Código aberto"
-      ]
+      ],
+      "conferencia": "Repositório e licença conferidos por nós. Funcionamento não homologado por nós."
     },
     {
       "nome": "radar-cnpj-mcp",
@@ -625,7 +646,8 @@
       "etiquetas": [
         "Grátis",
         "Código aberto"
-      ]
+      ],
+      "conferencia": "Repositório e licença conferidos por nós. Funcionamento não homologado por nós."
     },
     {
       "nome": "juridico-open",
@@ -643,7 +665,8 @@
       "etiquetas": [
         "Grátis",
         "Código aberto"
-      ]
+      ],
+      "conferencia": "Repositório e licença conferidos por nós. Funcionamento não homologado por nós."
     },
     {
       "nome": "DJEN",
@@ -662,7 +685,8 @@
       "etiquetas": [
         "Grátis",
         "Código aberto"
-      ]
+      ],
+      "conferencia": "Repositório e licença conferidos por nós. Funcionamento não homologado por nós."
     },
     {
       "nome": "eyecite",
@@ -680,7 +704,8 @@
       "etiquetas": [
         "Grátis",
         "Em inglês"
-      ]
+      ],
+      "conferencia": "Repositório e licença conferidos por nós. Funcionamento não homologado por nós."
     },
     {
       "nome": "timesheet",
@@ -716,7 +741,8 @@
       "etiquetas": [
         "Grátis no plano free",
         "Oficial"
-      ]
+      ],
+      "conferencia": "Repositório e licença conferidos por nós. Funcionamento não homologado por nós."
     },
     {
       "nome": "kimai-mcp",
@@ -734,7 +760,8 @@
       "etiquetas": [
         "Grátis",
         "Código aberto"
-      ]
+      ],
+      "conferencia": "Repositório e licença conferidos por nós. Funcionamento não homologado por nós."
     },
     {
       "nome": "texto-sem-cara-de-ia",

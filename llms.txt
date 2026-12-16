@@ -1,6 +1,6 @@
 # Vade Mecum TOTEM
 
-> Loja aberta de plugins, workflows e conectores jurídicos brasileiros para agentes de IA. Grátis, código aberto (Apache 2.0).
+> Ferramentas jurídicas gratuitas, projetos de código aberto e recursos para agentes de IA no direito brasileiro. O código deste repositório é Apache 2.0; minutas e workflows do conector TOTEM não têm licença aberta.
 
 Para instalar no Claude Code: `/plugin marketplace add totemlaw/vademecum`. O catálogo completo, com itens de terceiros, licenças e avisos, está em catalogo.json.
 

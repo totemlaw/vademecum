@@ -1,6 +1,6 @@
 # Vade Mecum TOTEM
 
-Plugins, workflows e conectores jurídicos brasileiros para o seu agente de IA. Tudo grátis e de código aberto.
+Ferramentas jurídicas gratuitas, projetos de código aberto e recursos para a sua IA: plugins, workflows e conectores para o direito brasileiro.
 
 Para advogados, o caminho mais simples é a página do Vade Mecum TOTEM, no site da TOTEM Arena: https://totemlaw.ai/vademecum?utm_source=plugin&utm_campaign=lancamento. A Arena está em beta, só por convite. Para solicitar, use o botão "Solicitar convite" nessa página ou escreva para atendimento@totemlaw.ai.
 
@@ -66,4 +66,4 @@ Veja `CONTRIBUTING.md`. Terceiros podem incluir itens por pull request.
 
 ## Licença
 
-Código sob Apache 2.0 (veja `LICENSE` e `NOTICE`). Os dados do Observatório da IA na Justiça estão sob CC BY 4.0.
+Código sob Apache 2.0 (veja `LICENSE` e `NOTICE`). Os dados do Observatório da IA na Justiça estão sob CC BY 4.0. As minutas-padrão e os workflows servidos pelo conector TOTEM não têm licença aberta: o uso é grátis pelo conector, mas os textos não são de código aberto. Itens de terceiros seguem a licença de cada projeto, indicada no `catalogo.json`.
